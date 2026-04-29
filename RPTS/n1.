@@ -1,0 +1,11 @@
+select 
+whs_location,
+p_l,part_number,part_desc,
+whs_qty,whs_code,
+shadow
+from NEEDUPC,PARTS, WHSELOC
+where shadow_number = shadow
+and whs_shadow = shadow
+and whs_company = 1
+order by whs_location, p_l,part_number
+;

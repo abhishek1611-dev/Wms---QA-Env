@@ -1,0 +1,84 @@
+Receiving
+
+*Menu in screens brings up popup menu so user does not leave the screen
+
+Bin Scan is nice (shows all existing bins for that part)
+
+	Need Modal for popup bin scan while putting it away
+
+They do not show Zone on handheld in direct recving, only on the desktop screen
+does on STD recving
+
+They show, Part#, Desc, UOM, qty UOM, total ship (or ordered) total recvd and 
+primary bin
+They also stop at qty each time
+
+Option of who is allowed to create new part/bin associations
+
+Always shows last part scanned
+Shows last tote used if usings STD receiving
+
+*Nice feature, each zone has it's own tote assigned and it remmembers.
+Does not allow user to put Zone D parts into zone B's tote
+
+STD recv Menu after completion  has 
+1) Create stock batch
+2) Display Lines
+3) Adjust Qty
+4) Cancel
+5) Exit
+
+#1, creates a batch for each tote
+
+Stocking (Putaway), 2 modes, Directed and Random
+
+Directed
+1) Scan Tote or Totes
+2) If displays the part# to find in what tote, and directs you to the bin
+   shows UOM, Qty Recvd, current stock in that bin
+3) Scan Part, Scan Bin, enter Qty
+4) when done, tells user, choice of first part, random mode, input prompt (?) and Complete
+5) Releases Tote when Complete, and posts back to host system
+
+Totes can be used for multiple users and multiple PO's, just not different zones
+
+Topview desktop screen, auto drops info off the screen after closed for x minutes
+
+Part History
+They show the Receiving process and qty and show the putaway and qty, 
+no running inventory total
+
+They use Oracle VirtualBox instead of VMware
+
+https://www.howtogeek.com/125640/how-to-convert-virtual-machines-between-virtualbox-and-vmware/#:~:text=VirtualBox%20and%20VMware%20aren't,should%20import%20and%20function%20properly.
+
+https://smallbusiness.chron.com/can-virtualbox-read-vmware-machines-33435.html
+
+
+
+Picking
+Scan Bin
+Verify Part
+Verify Tote
+Qty is optional and based on barcode
+
+Bar Graph of How many parts in each zone are to be picked
+New bar foreach zone for parts assigned with a count of picked and not picked
+Mobile printers are or can be used for bulk labels (parts that wont fit in a tote)
+
+Totes are used internally, parts are shifted to a container to ship
+Option to scan or not scan based on order type
+
+
+End of day schedule
+
+Cycle Count
+Create batch of parts or individual parts
+Create batch of Bins or individual bins
+Or Random
+Schedule counts, Schedule by bin sequence and cycles thru x days
+When Counting, as soon as the part is scanned, it asks the host for
+current inventory and current cost.
+Saves that and compares with total inventory for that part.
+
+

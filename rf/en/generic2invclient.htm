@@ -1,0 +1,198 @@
+<!-- IF 1 == 2 -->
+<!-- scan or enter part 
+  values needed are array("formName"=>"form1",
+                          "formAction"=>"whatever.php",
+                          "hiddens"=>"htmlOfHiddenFields",
+                          "color"=>"blue",
+                          "onChange"=>"do_bin();",
+                          "fieldType"=>"text",
+                          "fieldValue"=>"",
+                          "fieldPrompt"=>"Part Number",
+                          "fieldPlaceHolder"=>"Scan or enter Part",
+                          "fieldName"=>"scaninput",
+                          "fieldId"=>" id=\"partnum\"",
+                          "fieldTitle"=>" title=\"Scan or Enter Part Number\"",
+                          "msg"=>""
+  ); -- !>
+<!-- END -->
+<style>
+  @media screen and (max-width: 600px) {
+    .invparenttable {
+      position: relative;
+      left: 6px;
+      display: block;
+      overflow-x: auto;
+      white-space: nowrap;
+      width: 87%;
+    }
+  }
+</style>
+
+<form name="{formName}" action="{formAction}" method="get">
+  {hiddens}
+  <div class="w3-row-padding w3-margin-bottom">
+    <div class="" style="padding-top: 9px">
+      <div class="container {color} w3-padding-8">
+        <div class="w3-white">
+          <div class="w3-padding-8 FormHeaderFont">{msg}</div>
+          <span class="{color}"><br /></span>
+          <div class="clear"></div>
+          <div class="row">
+            <div class="col-75">
+              <table
+                style="position: relative; left: 6px"
+                class="table table-bordered table-striped invparenttable"
+              >
+                <tr>
+                  <td colspan="5" class="w3-white">
+                    <div
+                      class="col-75"
+                      style="
+                        word-wrap: normal;
+                        font-weight: bold;
+                        font-size: large;
+                        text-align: cput;
+                      "
+                    >
+                      {currentQtyOfPart}
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="FieldCaptionTD" align="left" width="10%">
+                    {fieldPrompt}
+                  </td>
+                  <td class="w3-white" colspan="4" align="left" width="10%">
+                    <input
+                      name="{fieldName}"
+                      type="{fieldType}"
+                      class="w3-white"
+                      onchange="{onChange}"
+                      value="{fieldValue}"
+                      placeholder="{fieldPlaceHolder}"
+                      min="0"
+                      max="1000000"
+                      {fieldId}
+                      {fieldTitle}
+                    />
+                  </td>
+                </tr>
+                <tr>
+                  {recount_table}
+                </tr>
+                <tr>
+                  {change_qty_radios}
+                </tr>
+                <!-- IF {buttons|count} > 0 -->
+                <tr>
+                  <td colspan="5">
+                    <!-- BEGIN {buttons} -->
+                    <button
+                      class="binbutton-small"
+                      id="{btn_id}"
+                      name="{btn_name}"
+                      value="{btn_value}"
+                      onclick="{btn_onclick}"
+                    >
+                      {btn_prompt}
+                    </button>
+                    <!-- END {buttons} -->
+                  </td>
+                </tr>
+                <!-- END -->
+              </table>
+            </div>
+          </div>
+          <br />
+          <!-- IF {msg2} <> "" -->
+          <div
+            class="col-75"
+            style="
+              word-wrap: normal;
+              font-weight: bold;
+              font-size: large;
+              text-align: cput;
+            "
+          >
+            {msg2}
+          </div>
+          <!-- END -->
+        </div>
+      </div>
+    </div>
+  </div>
+</form>
+<script>
+       document.{formName}.{fieldName}.focus();
+
+      function do_done()
+      {
+       document.form1.func.value="donePressed";
+       document.form1.submit();
+      }
+      function do_cancel()
+      {
+       document.form1.func.value="cancel";
+       document.form1.submit();
+      }
+
+      function do_back()
+      {
+       document.form1.func.value="back";
+       document.form1.submit();
+      }
+
+      const quantityInput = document.getElementById('entQty');
+
+  // Prevent typing negative numbers
+  quantityInput.addEventListener('keydown', (event) => {
+    // Disallow the minus key (keyCode 189 or key "-")
+    if (event.key === '-' || event.keyCode === 189) {
+      event.preventDefault();
+    }
+  });
+
+  // Ensure value is non-negative when pasting
+  quantityInput.addEventListener('input', () => {
+    if (quantityInput.value < 0) {
+      quantityInput.value = 0; // Reset to 0 if a negative value sneaks in
+    }
+  });
+ 
+
+  window.addEventListener('load', function() {
+      // Function to remove a specific query parameter
+      function removeQueryParam(url, param) {
+          var urlParts = url.split('?');
+          if (urlParts.length >= 2) {
+              var prefix = encodeURIComponent(param) + '=';
+              var params = urlParts[1].split(/[&;]/g);
+
+              // Filter out the parameter to remove
+              for (var i = params.length; i-- > 0;) {
+                  if (params[i].lastIndexOf(prefix, 0) !== -1) {
+                      params.splice(i, 1);
+                  }
+              }
+
+              url = urlParts[0] + (params.length > 0 ? '?' + params.join('&') : '');
+              return url;
+          } else {
+              return url;
+          }
+      }
+
+      document.getElementById('entQty').value='';
+
+      // Get the current URL
+      var currentUrl = window.location.href;
+
+      // Specify the parameter you want to remove
+      var paramToRemove = 'lastQty';
+
+      // Remove the specified parameter
+      var newUrl = removeQueryParam(currentUrl, paramToRemove);
+      // Update the URL without reloading the page
+      window.history.replaceState({}, document.title, newUrl);
+  });
+</script>

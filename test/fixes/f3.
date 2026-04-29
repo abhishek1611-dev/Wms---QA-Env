@@ -1,0 +1,3 @@
+
+update WHSEQTY set qty_avail = 2 where ms_shadow = 854209 ;
+delete from WHSELOC where whs_shadow = 854209 and whs_location = "";

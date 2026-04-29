@@ -1,0 +1,27 @@
+ASN 112100
+4	WIX	24006	Fuel Filter
+3	WIX	24066	Fuel/Water Separator
+3	WIX	24313	Cabin Air Filter
+1	WIX	33067	Fuel Filter
+1	WIX	33971	Fuel Filter
+1	WIX	46888	Air Filter
+
+Orders **************************************************
+123493
+Qty	Bin		Part#
+1	A-16-17-E	WIX 51794
+
+123494
+1	A-07-34-C	WIX 57899
+1	A-07-34-C	WIX 58815
+
+123495
+1	B-04-12-B	WIX 51064
+
+123496
+1	A-07-27-C	WIX 46888
+1	A-02-05-B	WIX WP10371
+
+
+Don't forget to manually put the worm back to priv 99 from 999
+

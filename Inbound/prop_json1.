@@ -1,0 +1,47 @@
+{
+	"Receipt": {
+		"TransType": "PO",
+		"DocumentId": "99705",
+		"OrderId": "99705",
+		"Company": "1",
+		"Vendor": "WIX",
+		"Items": [{
+			"OrderId": "99705",
+			"line_num": 1,
+			"User": "Dave E",
+			"ScannedUPC": "49876",
+			"UPCUOM": "EA",
+			"PL": "WIX",
+			"PartNumber": "49876",
+			"scanQty": "1",
+			"totalQty": "1",
+			"PartUOM": "EA",
+			"MdseType": "NI",
+			"timesScanned": "1",
+			"RecvdTo": "TOTE",
+			"scannedTo": "144"
+		}, {
+			"OrderId": "99705",
+			"line_num": 2,
+			"User": "Dave E",
+			"ScannedUPC": "51064",
+			"UPCUOM": "EA",
+			"PL": "WIX",
+			"PartNumber": "51064",
+			"scanQty": "3",
+			"totalQty": "3",
+			"PartUOM": "EA",
+			"MdseType": "NI",
+			"timesScanned": "3",
+			"RecvdTo": "TOTE",
+			"scannedTo": "144"
+		}],
+		"Summary": {
+			"TransType": "PO",
+		        "DocumentId": "99705",
+			"OrderId": "99705",
+			"totalLines": 2,
+			"totalQty": 4
+		}
+	}
+}

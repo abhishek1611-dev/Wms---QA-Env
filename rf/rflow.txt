@@ -1,0 +1,43 @@
+
+From menu with no active batch for this user;
+if active batch;
+ Ask 1) Review Current Receiving Allows finalizing
+     2) Abandon (this is dangerous, may need some sort of security measure)
+     
+If not;
+ Ask Receive type;
+  1) Purchase Order
+  2) ASN
+  3) Transfer
+  4) Customer Return
+  5) Special Order
+
+if 1, 2 or 3; (back to Receive Type)
+ Ask Receive to
+  a) Cart/Pallet 
+  b) Shelf
+
+ if 1,2 or 5) Ask Vendor (back to Receive to)
+ 	Ask PO's or ASN's for Vendor
+ if 3) Ask Store
+	Ask Transfer's from store
+ if 4) Ask Customer
+	Ask Credits or RMA's from Cust
+
+ Once POs/Transfers, etc selected
+ Scan Part
+ if part is NOF (Red screen, re-ask Scan Part)
+ if more than 1 part is found, select choose part
+ if good part or good choice;
+
+ Ask Bin but allow qty override if click on qty field 
+ future: if part has serial number flag, ask serial # or lot # (required)
+
+ Once Bin is scanned, if (a) above, check pack id
+                      if (b) check bins
+
+  Bad Bin, red screen re-ask bin
+  Good Bin, Green screen, add info to batch record for this user.
+
+
+

@@ -1,0 +1,19 @@
+select distinct 
+packing_slip,
+po_number,
+A.batch_num,
+host_po_num
+-- count(*) as Items,
+-- sum(scanQty) as totScanQty,
+-- sum(totalQty) as totalQty,
+-- sum(totalOrd) as totalOrd,
+-- sum(qty_stockd) as Stocked
+from RCPT_SCAN A, RCPT_INWORK B, POHEADER C
+where A.scan_status < 1
+and C.wms_po_num = A.po_number
+and B.batch_num = A.batch_num
+and B.wms_po_num = A.po_number
+order by po_number
+;
+
+

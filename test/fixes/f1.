@@ -1,0 +1,2 @@
+update WHSELOC set whs_qty = 12 where whs_shadow = 854198 and whs_location = "S H 75";
+delete from WHSELOC where whs_shadow = 854198 and whs_location = "";

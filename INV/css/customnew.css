@@ -1,0 +1,56 @@
+
+.header-title {
+    background-color: #e6f0fa;
+    padding: 10px;
+}
+
+.count-table {
+    margin-top: 20px;
+}
+
+.count-table th,
+.count-table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.custom-btn {
+    margin-right: 10px;
+}
+
+.schedule-section {
+    margin-top: 30px;
+}
+
+.tab-content {
+    padding-top: 20px;
+}
+
+/* 
+inventory_count css start */
+
+.modal-dialog {
+    max-width: 500px;
+}
+
+/* Align labels to the left */
+.form-label {
+    text-align: left;
+}
+
+
+.create-countmodel1{
+width: 250px;
+}
+
+.inventory-main-div .form-label1{
+    float: left;
+}
+.form-label1{
+    
+    float: left;
+    text-align: left;
+   
+}
+/* 
+inventory_count css end */

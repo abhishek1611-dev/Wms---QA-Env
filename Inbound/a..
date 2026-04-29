@@ -1,0 +1,43 @@
+"ORD"=>array(  // Sales Order Header
+(
+ 0=>"order_type", // O=Order, T=Transfer, D=Debit Memo
+ 1=>"host_order_num", // Order number in docs
+ 2=>"customer_id",
+ 3=>"company",
+ 4=>"date_required",
+ 5=>"enter_by", // host entered by
+ 6=>"enter_date", // host enter date
+ 7=>"host_po_num", // customer po#
+ 8=>"priority", // Order Priority 0=Highest,99=lowest, 0-5 automatically released to floor
+ 9=>"ship_complete", // Y/N
+ 10=>"mdse_type", // M=Mdse D=Defect, C=Core
+ 11=>"ship_via",
+ 12=>"spec_order_num", // Incoming Document if whole order is a Special Order
+ 13=>"conveyor", // conveyor to route order to when shipping
+ 14=>"drop_ship_flag", // if dropship
+ 15=>"special_instr",  //24 character special handling info
+ 16=>"shipping_instr", //24 character shipping info
+ 17=>"messg"    // message text varchar
+), // end Sales Order Header
+
+"ITM"=>array(  // Sales Order Items
+(
+ 0=>"ord_num", // host order number
+ 1=>"line_num", // item number
+ 2=>"p_l",
+ 3=>"part_number",
+ 4=>"part_desc",
+ 5=>"uom",
+ 6=>"qty_ord",
+ 7=>"min_ship_qty", // minimum qty to ship
+ 8=>"case_qty", // case qty
+ 9=>"inv_code", // default "0" -- 0=Normal 1=Defect 2=core
+ 10=>"hazard_id", // char(3) hazard code
+ 11=>"part_weight",
+ 12=>"part_subline",
+ 13=>"part_category",
+ 14=>"part_group",
+ 15=>"part_class",
+ 16=>"specord_num" // Incoming Document if line is a Special Order
+)
+

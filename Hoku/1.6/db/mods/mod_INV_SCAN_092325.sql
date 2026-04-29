@@ -1,0 +1,6 @@
+ALTER TABLE INV_SCAN
+  ADD COLUMN mark_as_counted INT DEFAULT 0;
+
+ALTER TABLE inv_schedule_parts
+  ADD COLUMN qty INT DEFAULT 0;
+

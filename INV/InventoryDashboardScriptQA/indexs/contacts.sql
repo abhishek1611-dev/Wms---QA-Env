@@ -1,0 +1,1 @@
+CREATE INDEX idx_contacts_email ON contacts (email);

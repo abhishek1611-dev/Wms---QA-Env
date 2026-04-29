@@ -1,0 +1,13 @@
+select
+p_l as PL,
+part_number as PartNumber,
+part_desc as PartDesc,
+(qty_avail + qty_alloc) as QOH
+from PARTS A, WHSEQTY B
+
+where p_l like "CRP%"
+and B.ms_shadow = A.shadow_number
+and ms_company = 1
+order by p_l,part_seq_num,part_number
+;
+

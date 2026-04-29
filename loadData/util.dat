@@ -1,0 +1,27 @@
+19|0|System Setup Utilities|blank_menu.gif| |40|
+19|1|Bluejay Users|images/users1.png|WEB_USERS_list.php|90|
+19|2|Bluejay Menu Maintenance|images/Menu.jpg|WEB_MENU_list.php|90|
+19|3|BlueJay Group Maintenance|images/group1.jpg|WEB_GROUPS_list.php|90|
+19|4|Messages|images/message.jpg|MESSAGES_list.php|99|
+19|8|Invoice Message Maintenance|blank_menu.gif|INV_MESSG_list.php|50|
+19|9|Store Terminal Information|blank_menu.gif|store_terminals_list.php|50|
+19|10|Admin Menu|images/toolbox1.gif|webmenu.php?menu_num=99|98|
+19|12|Catalog Maintenance|blank_menu.gif|webmenu.php?menu_num=83|50|
+19|20|Utilitiy Program Downloads|blank_menu.gif|webmenu.php?menu_num=21|99|
+19|21|System Status|blank_menu.gif|SYS/sys_stat.php|10|
+19|22|Test Menu|blank_menu.gif|webmenu.php?menu_num=98|90|
+19|23|Menu List by Priv Level|blank_menu.gif|SYS/menu_list.php|99|
+19|26|Whats my IP Address|blank_menu.gif|/ip.php|0|
+20|0|Main Menu|blank_menu.gif| |0|
+20|1|Salesmen Reports|images/report7.gif|webmenu.php?menu_num=28|0|
+20|3|Customer Maintenance Programs|images/maint1.jpg|webmenu.php?menu_num=38|3|
+20|5|Inventory Control|images/inventory.png|webmenu.php?menu_num=33|3|
+20|7|Warehouse Management System|images/wms1.png|webmenu.php?menu_num=85|1|
+20|9|Counter/Dispatch Menu|images/Delivery_icon1.jpg|webmenu.php?menu_num=13|0|
+20|10|Claim Forms|images/brokenbox.png|webmenu.php?menu_num=92|0|
+20|11|Fulfillment Master Menu|images/fullfil.png|webmenu.php?menu_num=82|1|
+20|16|Reports|images/reports_group.jpg|webmenu.php?menu_num=25|3|
+20|17|Branch Manager Reports|images/report3.jpg|webmenu.php?menu_num=29|2|
+20|18|QR Code Generator|images/qrcode.gif|http://zxing.appspot.com/generator/|0|_blank
+20|20|System Setup Utilities|images/setting1.png|webmenu.php?menu_num=19|14|
+20|99| |images/worm1c.gif|webmenu.php?menu_num=22|99|

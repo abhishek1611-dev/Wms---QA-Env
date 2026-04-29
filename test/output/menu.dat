@@ -1,0 +1,80 @@
+menu_num|menu_line|menu_desc|menu_image|menu_url|menu_priv|menu_target
+19|0|System Setup Utilities|images/blank_menu.gif| |40| 
+19|1|Warehouses|images/whse.png|SYS/COMPANY.php|90| 
+19|2|WMS Options|images/setting1.png|SYS/COPTIONS.php|99| 
+19|3|Users Maintenance|images/users1.png|SYS/WEB_USERS.php|90| 
+19|4|Menu Maintenance|images/Menu.jpg|SYS/WEB_MENU.php|90| 
+19|5|Group Maintenance|images/group1.jpg|SYS/WEB_GROUPS.php|90| 
+19|8|Control Record Maintenance|images/bpush0d.gif|SYS/CONTROL.php|99| 
+19|9|Printer Setup|images/print3.gif|SYS/PRINTERS.php|80| 
+19|12|Ship Via Codes|images/truck.png|SYS/SHIPVIA.php|80| 
+19|20|Hazard Codes|images/skull_warn2.png|SYS/HAZARD_CODES.php|80| 
+19|21|System Status|images/blank_menu.gif|SYS/sys_stat.php|99| 
+19|22|Test Menu|images/blank_menu.gif|webmenu.php?menu_num=98|99| 
+19|23|Menu List by Priv Level|images/reports-icon.png|SYS/menu_list.php|90| 
+19|24|List of WMS Options|images/report3.jpg|RPTS/option_list.php|90| 
+19|26|Whats my IP Address|images/dkblu-ma.gif|/ip.php|0| 
+19|28|Show Session Vars|images/blank_menu.gif|SYS/show_session.php|50| 
+19|30|Allocate Orders After Hours|images/blank_menu.gif|daemons/allocate.php|90| 
+20|0|Main Menu|images/blank_menu.gif| |0| 
+20|2|Incoming|images/truck.png|webmenu.php?menu_num=38|0| 
+20|4|Outgoing|images/pickup1.jpg|webmenu.php?menu_num=21|0| 
+20|5|Inventory Control|images/inventory.png|webmenu.php?menu_num=33|3| 
+20|7|Labels|images/invoices.gif|webmenu.php?menu_num=85|3| 
+20|16|Reports|images/reports_group.jpg|webmenu.php?menu_num=25|3| 
+20|30|RF User Menu|images/barcodebw.png|webmenu.php?menu_num=100|0| 
+20|80|System Setup Utilities|images/setting1.png|webmenu.php?menu_num=19|14| 
+20|90|Log Off|images/login1.gif|Login.php|0| 
+20|99| |images/worm1c.gif|webmenu.php?menu_num=22|999| 
+21|0|Orders|images/blank_menu.gif|webmenu.php?menu_num=21|1| 
+21|1|Outbound Dashboard|images/openorders.png|Outbound/outbound_desk.php|0| 
+21|2|Picking|images/pick.png|rf/pickQue.php|0| 
+21|10|Packing|images/pack.png|rf/pack.php|0| 
+21|80|Stock Check|images/StockView.png|rf/stockchk.php|0| 
+25|5|Customer List|images/customer.gif|RPTS/cust_list.php|5| 
+25|10|Vendor List|images/vendor.png|RPTS/vend_list.php|5| 
+25|15|Tote List|images/blank_menu.gif|RPTS/toteList.php|0| 
+33|2|Part Inventory|images/invoices.gif|IC/PARTS.php|20| 
+33|3|Product Line Listing|images/blank_menu.gif|RPTS/pl_list.php|0| 
+33|4|Part Inventory Report|images/report7.gif|RPTS/inv_list.php|0| 
+33|5|Parts in Inventory with No Bin|images/missing.png|RPTS/emptyBin.php|0| 
+33|6|Part History|images/igk7.gif|IC/stockvw.php|0| 
+33|7|Parts with Inventory UPC List|images/barcode.png|RPTS/noUPC.php|10| 
+33|8|Unit Of Measure Code Maintenance|images/scale.png|WHSE/UOMCODES.php|91| 
+33|10|Empty Bins Report|images/fullfil.png|RPTS/emptyBin1.php|0| 
+33|11|Aisle Guide - Show Bin Usage|images/shelfspace.png|RPTS/aisleGuide.php|0| 
+33|12|Warehouse Zones|images/wzones.png|WHSE/WHSEZONES.php|80| 
+33|14|BIN Types|images/toolbox1.gif|WHSE/BINTYPES.php|91| 
+33|15|Upload UPC Codes|images/barcodebw.png|WHSE/upc_upl.php|91| 
+33|18|Upload Warehouse Bins|images/uploadbw.png|WHSE/bin_upl.php|90| 
+33|80|Stock Check|images/StockView.png|rf/stockchk.php|0| 
+38|1|Inbound Operations|images/rep.gif|Inbound/inbound_desk.php|1| 
+38|2|Receive PO|images/purchasing.png|rf/recv_po.php|0| 
+38|18|Putaway List|images/toolbox1.gif|Inbound/putawayList.php|0| 
+38|20|Putaway|images/putaway2.png|rf/putaway.php|0| 
+38|22|Pallet/Tote Move|images/forklift.jpg|rf/palletmove.php|0| 
+38|24|Part Move|images/transfers.png|rf/partmove.php|0| 
+38|30|Stock Check|images/StockView.png|rf/stockchk.php|0| 
+38|49|Scanner Test|images/barcode.png|rf/scantest.php|10| 
+38|50|Inventory|images/whse.png|rf/inv1.php|99| 
+85|4|Bin Labels|images/blank_menu.gif|labels/ppbins.php|0| 
+85|6|Print Part Bar Codes|images/blank_menu.gif|labels/ppartbc.php|0| 
+85|10|Print Tote/Pallets Barcodes|images/barcodebw.png|labels/pptotes.php|0|_blank
+85|50|QR Code Generator|images/qrcode.gif|http://zxing.appspot.com/generator/|3| 
+98|0|Test Menu|images/blank_menu.gif|webmenu.php?menu_num=98|90| 
+98|2|Build Test Transaction from Count|images/blank_menu.gif|test/bld_transfile.php|99| 
+98|3|Input string|images/blank_menu.gif|test/input.php|0| 
+98|4|Check Screen Resolution|images/blank_menu.gif|http://whatismyscreenresolution.net/|0|_blank
+98|5|Test Comm to PW system|images/blank_menu.gif|test/test_pwpost1.php|99| 
+98|6|Display Available Icons|images/blank_menu.gif|RPTS/graphics.php|99| 
+100|0|RF Menu|images/add_to_order.gif|webmenu.php?me nu_num=100|0| 
+100|10|Picking|images/pick.png|rf/pickQue.php|0| 
+100|12|Packing|images/pack.png|rf/pack.php|0| 
+100|20|Stock Check|images/StockView.png|rf/stockchk.php|0| 
+100|30|Receive PO|images/purchasing.png|rf/recv_po.php|0| 
+100|32|Putaway|images/putaway2.png|rf/putaway.php|0| 
+100|34|Pallet/Tote Move|images/forklift.jpg|rf/palletmove.php|0| 
+100|36|Part Move|images/transfers.png|rf/partmove.php|0| 
+100|38|Inventory Adjustment|images/invadj.png|rf/stockchk.php?invAdj=Y|50| 
+100|50|Inventory|images/whse.png|rf/inv1.php|91| 
+100|99|Log Off|images/login1.gif|Login.php|0| 

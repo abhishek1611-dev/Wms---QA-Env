@@ -1,0 +1,3 @@
+
+ALTER TABLE `INV_ERROR`
+  ADD COLUMN `bin` varchar(100) DEFAULT NULL;

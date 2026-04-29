@@ -1,0 +1,11 @@
+Watch Problems
+
+Browser
+1) Can't find way to set Homepage
+2) No refresh 
+3) Can't setup favorites
+4) back button doesn't work, gets network error
+
+OS
+1) Can't find way to re-org slider screens, would like to remove the fitness stuff and put the WMS there
+

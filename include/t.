@@ -1,0 +1,17 @@
+<?php
+
+$tote_qty=1;
+$tote_qty = $tote_qty + 2;
+$tote_qty = $tote_qty + 3;
+$tote_qty = $tote_qty + 4;
+$tote_qty = $tote_qty + 5;
+$tote_qty = $tote_qty + 6;
+$tote_qty = $tote_qty + 7;
+$tote_qty = $tote_qty + 8;
+$tote_qty = $tote_qty + 9;
+$tote_qty = $tote_qty + 10;
+$tote_qty = $tote_qty + 11;
+$tote_qty = $tote_qty + 12;
+
+echo $tote_qty;
+

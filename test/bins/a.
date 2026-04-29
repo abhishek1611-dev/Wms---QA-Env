@@ -1,0 +1,4 @@
+select wb_location from WHSEBINS
+-- where wb_status <> "T"
+;
+

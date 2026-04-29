@@ -1,0 +1,83 @@
+@media (max-width: 768px) {
+    .input-field1{
+        width: 180px;
+    }
+    .row {
+        flex-direction: column;
+        align-items: stretch !important;
+    }
+    .my-2 {
+        margin-top: 1rem !important;
+        margin-bottom: 1rem !important;
+    }
+    h4 {
+        font-size: 1.2rem;
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+    .offset-1 {
+        margin-left: 0 !important;
+    }
+    .col-4, .col-3 {
+        width: 100% !important;
+        padding: 0.5rem 0 !important;
+    }
+    .input-group {
+        width: 100%;
+    }
+    .input-group .form-control {
+        font-size: 0.9rem;
+        padding: 0.7rem;
+    }
+    .input-group .input-group-text {
+        font-size: 0.9rem;
+        padding: 0.7rem;
+    }
+    #create-new-count,
+    #importfiledoc {
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+    #importfiledoc {
+        margin-left: 0 !important;
+    }
+    /* create count modal css for mobile */
+    .Create-Count-Main .modal-dialog {
+        max-width: 95%;
+        margin: 1rem auto;
+    }
+    .Create-Count-Main .modal-header h5 {
+        font-size: 1.25rem;
+    }
+    .Create-Count-Main .form-group label,
+    .Create-Count-Main .form-label {
+        font-size: 0.9rem;
+    }
+    .Create-Count-Main .form-control,
+    .Create-Count-Main .form-select {
+        font-size: 0.9rem;
+    }
+    .Create-Count-Main .row {
+        margin: 0;
+    }
+    .Create-Count-Main .col-4,
+    .Create-Count-Main .col-5 {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+    .Create-Count-Main .form-check {
+        margin-bottom: 1rem;
+    }
+    .Create-Count-Main .input-group .input-group-text {
+        font-size: 0.9rem;
+    }
+    .Create-Count-Main .modal-footer button {
+        width: 100%;
+    }
+    #from-date-to-date-container,
+    #dynamicCountContainer,
+    #from-date-to-date-rec-count-msg-container,
+    #by-bin-or-part-container {
+        margin-bottom: 1rem;
+    }
+}

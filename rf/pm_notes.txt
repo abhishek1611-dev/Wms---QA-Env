@@ -1,0 +1,25 @@
+
+Partmove outline
+
+1) Scan Part or Source bin/tote
+   If part set partInfo = result
+   if Bin/Tote Set sourceInfo = result
+2) If part is scanned force source bin with validation
+   Warn if part is not in scanned bin
+    If Not OK, scan source bin again
+    if OK, Make them select the bin the part was supposed to be in from list, 
+     Make that the source bin
+2a) if Bin was scanned, force scan of part
+   Warn if part is not in that bin
+    If Not OK, scan part again
+    if OK, Make them select the bin bin part was supposed to be in from list, 
+     Make that the source bin
+
+3) Scan Dest bin/tote
+   if tote and in use elsewhere.
+   Also, check to make sure source and dest bin is not the same.
+   of not OK don't allow use of that tote and ask again.
+
+
+
+

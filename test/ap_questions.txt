@@ -1,0 +1,63 @@
+
+
+Whse Manager Auto Plus Dean Didley
+
+1130 East Kerney St Mesquite TX 75149
+
+Mike Middleton, Mobile 972.814.1307
+
+
+General
+
+What are the zones?
+
+What do they print?
+
+What label printers are there
+
+Are there printers in each zone
+
+Defects and core handling?
+
+Verification of Stock Returns (is it our part?), what if it's not?
+
+User security levels and restrictions
+
+...
+
+Picking,
+
+Are they printing them, if not, how to they call them up on the gun?
+
+Are they using cluster or batch picking or just zone/ order picking
+
+
+When Receiving,
+
+Receive, then putaway
+
+    When does it send the recpt info to host, when received or when putaway
+    If multiple people are recving po, when 1 is done, what happens?
+    does it send each persons recving as a separate receipt?
+    What adds a shipment to the putaway queue
+    If a pallet is moved to a bin location what happens
+    If a pallet is moved, does it ask to schedule putaway?
+    After completing a line item, do they allow the user on the handheld to review and change what they did?
+    what happens if the user scans a part that is not on the PO?
+    Does it ask packing slip number or any other questions other than PO# (ASN#,RMA#,...)?
+    Does it force someone to review the receipt (if the po was not received in full)?
+
+Inventory
+
+Types they are using and process
+
+Moving items
+
+Does system track moving pallets or totes
+
+Packing
+
+difference between own trunk (shipped in a tote) vrs shipping UPS or ?
+
+
+

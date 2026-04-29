@@ -1,0 +1,4 @@
+select whs_location
+from WHSELOC
+where whs_qty > 0
+;

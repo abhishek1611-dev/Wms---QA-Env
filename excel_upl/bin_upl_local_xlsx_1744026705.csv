@@ -1,0 +1,5 @@
+"Scheduler name",Occurance,"From Date","To Date",Zone,Aisle,"Section ","Bin From","Bin To"
+"bin1 zone 1",1,2025-04-07,2025-04-07
+"bin1 zone 2",1,2025-04-07,2025-04-07,A
+"bin1 zone 3",1,2025-04-07,2025-04-07,A,3
+"bin1 zone 4",1,2025-04-07,2025-04-07,A,3,17,A-03-17-A,A-03-17-G

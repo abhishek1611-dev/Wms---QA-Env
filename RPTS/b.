@@ -1,0 +1,8 @@
+select p_l,count(*) as cnt
+from PARTS,WHSEQTY
+where p_l like "%"
+and ms_shadow = shadow_number
+and (qty_avail <> 0
+or qty_alloc <> 0)
+group by p_l
+;

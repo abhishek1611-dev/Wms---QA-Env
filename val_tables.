@@ -1,0 +1,18 @@
+Need setup maint program for companys
+x WHSEZONES
+BINTYPES     
+SHIPVIA      
+HAZARD_CODES 
+UOM_CODES    
+ALTYPES      
+CATEGORYS    
+PARTCLASS    
+PARTGROUPS   
+SUBLINES     
+CONTROL      
+COPTDESC     
+
+COPTIONS     -- Harder one
+
+
+WEB_GRAPHICS 

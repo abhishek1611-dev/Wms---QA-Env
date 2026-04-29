@@ -1,0 +1,265 @@
+Containers
+
+What do they call them? I'm calling them containers, they may be pallets?.
+Where is the current hardware?
+Windows 2019 server
+Intermic CK30
+What about label printers
+
+
+Who has the current pallet inventory and in what?
+I have to access it to
+
+Discuss flow of 38 to 33 movement
+
+Who is going to show the code 1 2 or 3
+Decribe/Show some of the current In/Outs
+Discuss what we actually need for day 1
+Decide what are we going to get in on regular basis
+Decide what we need to send back 
+
+We will move further down the integration road in the next few months
+What are the current scanners
+
+Need Vendors
+Need P/L
+Need PARTS (with the code for Stock, Return or Scrap)
+Need UPCs
+Need list of what parts are in what pallet group
+
+
+
+NEW STUFF
+Add new Container header and detail , header has current zone or bin
+add new field in WHSEQTY qty_staging (in containers)
+
+Import Container somehow
+
+receiving goes to container
+Putaway comes from containers (modeled from current direct to bin)
+
+
+Chicken and Egg Syndrome
+1) Receiving and moving pallets out of receiving should require user to set 
+   their zone to RCV, however, currently receiving does not require it, 
+   nor is there any facility to set it.
+ 
+
+
+
+AutoPlus
+38 / 33 stuff
+Devices 
+
+New Menu for Incoming
+JMO Main Menu
+	Shipping ?
+	Inventory
+	Receiving
+	Packing
+	Picking
+	Other ?
+Ours
+	Incoming
+	Outgoing
+	Inventory Control
+	Labels
+	Reports
+	Setup
+
+JMO Receiving menu;
+	Arrived on Dock
+	Immediate Returns ?
+	Park Tote ?
+	Receive ASN
+	Receive PO
+	Receive RGA
+	Receive Transfer
+	Returns ?
+	Stocking ?
+
+
+Options
+	Receiving 
+		Allow Over Receiving on PO
+		Allow Over Receiving on RGA
+		Allow Over Receiving on TRN
+		Allow Receiving PO on ASN
+		Allow Interleaving for Receiving ?
+	User priviledge set for who can create new bin associations
+
+		
+		
+Receiving Flow
+	Enter PO/ASN/RGA/TRN #
+	Scan Part (after part scan, you can lookup all bins and qty that part has)
+	Scan Bin (if bin is not assigned to that part, as If OK)
+		Enter Qty  (I allow them to override qty befor scanning bin)
+	
+       after each scan, it shows the part, Total Qty, last scan qty and last bin
+	Menu allows showing parts remaining on ASN (or document)
+
+	when standard receiving (to tote), where you scan a part, it no tote was defined for that part, then it allows any tote not in use to be scanned.
+        if tote was scanned for zone A, and the part the part is going to zone B, it won't let you use that tote for that part, you must scan a different tote
+ (I think I do this, but I'm not limited to a single receiving)
+    if does HOWEVER, tell you which tote to put it in.
+
+	Completing Receiving 
+	 * direct to bin, ask complete receiving, a yes goes back to menu and initiates export to host
+	 * standard, asks initiate Stock Batch (putaway) (does not require them moving the tote to the new location)
+
+     Putaway, always directs to primary bin, asks method,
+	* Directed, orders the parts in that bin by bin, you have to hunt for the part
+	* Random, you scan a part, it tells you where to put it
+
+	Directed, scan tote, shows part to find, bin and qty
+		scan part,
+		scan bin,
+		enter qty (if you don't override qty, it will keep asking for that part until there are no more
+	repeat until no more parts to putaway
+        after completion, it sends those parts from that tote back as a receiving to the HOST
+
+If an ASN is received in it's entirety, it is automatically closed
+
+----- Dash Board -------
+Header Section
+ batch#, pack slip, Host PO, start date, status,
+Detail
+ line#, pl,part#, descript, UM, qty Ord, shipd, recvd, stockd, open
+Users
+ user, funct, last update
+Totes
+ tote_code, items in it
+----- Dash Board -------
+
+Part History
+Company
+doc# (PO,Ord,...)
+shipment# (ASN#, ???
+input type (scanned, manual)
+datetime
+user
+barcode
+uomqty
+barcodeqty
+UOM
+extentedQty
+Bin
+Tote
+
+		
+       
+09/12/22 ******************************************
+When user is working on something a record must be placed in a table 
+indicating;
+	What function there in (PIC,RCV,CNT,...)
+	What order or po or ? there are working on
+	last update
+ 	last location
+
+Need activity table for each order and receipt
+
+
+SBC Questions about JMO integration
+If a part is not picked and the customer is set to B/O, what happens, does the JMO handle the B/O or the SBC?  SBC tracks then sends new order# to WMS
+
+what type of field is the SBC host user id?
+
+PartsWatch
+May want to ftp inventory count requests
+May want the WMS to send back inventory and bin location file noghtly so PW can load into part notes
+
+Sublines, FPS says they currently are using them, but I didn't see any
+
+
+
+Partswatch
+Add company to ITM record
+Add company to DRP record
+Add company to ORL record
+
+
+File sequence 
+01	Vendors
+02	Product Line
+03	Unit of Measure Codes
+04	Product Classes
+05	Product Groups
+06	Sublines
+07	Categories
+08	Ship Via Codes
+10	Parts
+11	Part UPC and Unit of Measure
+20	Customers
+30	Incoming - Purchase Orders, ASN, Cust Return, Transfer In
+40	Outgoing - Sales Orders, Transfer Out, Vendor Return
+
+
+Need PW user table def
+I need to send JSON payloads examples to PW
+
+
+
+Thoughts  
+Tue Jul 18 2023
+Thoughts on starting point for WMS
+Glossory: GBIN - "Unknown Bin"  or a generic Aisle
+All pickers would get a barcode for the GBIN or label begining and end of each aisle.
+
+Convert stores inventory to WMS will all parts in GBIN as an overstock bin.
+
+As picks come out, they will be instructed to go to GBIN
+
+As receiving, moves and inventory are completed the parts are moved from GBIN 
+to a real bin. The next Order will automatically send thhe user to the correct bin
+
+Problem: if we had 5 of part A in stock in GBIN and a receiving is done for 5 more,
+         5 would still be in GBIN and 5 in the correct bin.
+	Would need some program to show all parts in GBIN and another bin,
+	with option to move GBIN parts to the new bin.
+
+
+
+Delete notes;
+Have 1 delete transaction to delete PO's and Sales Orders
+
+From	Host_document_id	entity	type
+IN	PO#             	Vendor	P
+IN	ASN#            	Vendor	A
+IN	Credit #        	Cust#	R
+IN	Transfer#		Vendor	T
+IN	SpecOrder#		Vendor	S
+OUT	SalesOrder#		Cust#	O
+OUT	Return#             	Vendor	D
+OUT	Transfer#		Cust#	T
+
+{
+"DELETE": 
+ {
+  "del_type": "IN", 
+  "host_document_id": "R0001-45200",
+  "entity": "ACP",
+  "doc_type": "P",
+  "company": "1"
+  }
+}
+{
+"DELETE": 
+ {
+  "from": "OUT", 
+  "host_document_id": "123456",
+  "entity": "12345",
+  "type": "O",
+  "company": "1"
+  }
+}
+
+
+for 8/29/23 *********************************************
+Questions/Info
+1) I need a full list of new bins to load into the system
+2) Do you want to keep the Datalogic scanner
+3) Need a list of printers and their IP address
+4) Need to update PARTS, Customers Vendors
+
+

@@ -1,0 +1,681 @@
+table_name	COLUMN_NAME	DATA_TYPE	IFNULL(CHARACTER_MAXIMUM_LENGTH ,"")
+ALTERNAT	alt_shadow_num	int	
+ALTERNAT	alt_part_number	char	25
+ALTERNAT	alt_type_code	smallint	
+ALTERNAT	alt_uom	char	3
+ALTERNAT	alt_sort	int	
+ALTYPES	al_key	smallint	
+ALTYPES	al_desc	char	30
+ATTRBUTE	attr_id	int	
+ATTRBUTE	attr_code	char	3
+ATTRBUTE	attr_setting	varchar	64
+ATTRCODE	acode_code	char	3
+ATTRCODE	acode_sys	char	3
+ATTRCODE	acode_desc	varchar	40
+BINTYPES	typ_company	smallint	
+BINTYPES	typ_code	char	3
+BINTYPES	typ_desc	char	30
+BINTYPES	typ_pick	tinyint	
+BINTYPES	typ_recv	tinyint	
+BINTYPES	typ_core	tinyint	
+BINTYPES	typ_defect	tinyint	
+CATEGORYS	cat_id	char	3
+CATEGORYS	cat_desc	char	30
+COMPANY	company_number	smallint	
+COMPANY	company_name	char	34
+COMPANY	company_address	char	34
+COMPANY	company_city	char	30
+COMPANY	company_state	char	2
+COMPANY	company_zip	char	10
+COMPANY	company_phone	char	14
+COMPANY	company_abbr	char	10
+COMPANY	company_region	char	20
+COMPANY	company_fax_num	char	14
+COMPANY	company_logo	varchar	128
+COMPANY	host_company	char	6
+CONTROL	control_key	char	8
+CONTROL	control_company	smallint	
+CONTROL	control_number	int	
+CONTROL	control_maxnum	int	
+CONTROL	control_reset_to	int	
+COPTDESC	copt_number	smallint	
+COPTDESC	copt_desc	varchar	50
+COPTDESC	copt_desc1	varchar	50
+COPTDESC	copt_cat	varchar	40
+COPTDESC	copt_text	text	65535
+COPTIONS	cop_company	smallint	
+COPTIONS	cop_option	smallint	
+COPTIONS	cop_flag	varchar	128
+CUSTOMERS	customer	varchar	20
+CUSTOMERS	name	varchar	40
+CUSTOMERS	addr1	varchar	40
+CUSTOMERS	addr2	varchar	40
+CUSTOMERS	city	varchar	25
+CUSTOMERS	state	char	2
+CUSTOMERS	zip	char	10
+CUSTOMERS	ctry	char	3
+CUSTOMERS	contact	varchar	30
+CUSTOMERS	phone	varchar	20
+CUSTOMERS	email	varchar	128
+CUSTOMERS	ship_via	char	4
+CUSTOMERS	num_notes	int	
+CUSTOMERS	last_trans	datetime	
+CUSTOMERS	allow_bo	char	1
+DATA_SERVERS	actionName	varchar	64
+DATA_SERVERS	serverName	varchar	32
+DATA_SERVERS	requestData	text	65535
+DATA_SERVERS	description	text	65535
+DATA_SERVERS	returnData	text	65535
+DRECPTS	rcp_number	int	
+DRECPTS	rcp_line	smallint	
+DRECPTS	shadow	int	
+DRECPTS	p_l	char	3
+DRECPTS	part_number	char	22
+DRECPTS	upc	char	25
+DRECPTS	barcode_qty	int	
+DRECPTS	qty_recvd	int	
+DRECPTS	qty_bo	int	
+DRECPTS	qty_cancel	int	
+DRECPTS	uom	char	3
+DRECPTS	man_qty_ovrd	char	1
+DRECPTS	serial_number	varchar	30
+DRECPTS	bin_pack	char	15
+DRECPTS	rcp_status	tinyint	
+DRECPTS	mdse_price	decimal	
+DRECPTS	core_price	decimal	
+DROPSHIP	order_num	int	
+DROPSHIP	name	varchar	40
+DROPSHIP	addr1	varchar	40
+DROPSHIP	addr2	varchar	40
+DROPSHIP	city	varchar	25
+DROPSHIP	state	char	2
+DROPSHIP	zip	char	10
+DROPSHIP	ctry	char	3
+DROPSHIP	phone	varchar	20
+DROPSHIP	email	varchar	128
+ENTITY	entity_num	int	
+ENTITY	entity_type	char	1
+ENTITY	host_id	varchar	20
+ENTITY	name	varchar	40
+ENTITY	addr1	varchar	40
+ENTITY	addr2	varchar	40
+ENTITY	city	varchar	25
+ENTITY	state	char	2
+ENTITY	zip	char	10
+ENTITY	ctry	char	3
+ENTITY	contact	varchar	30
+ENTITY	phone	varchar	20
+ENTITY	email	varchar	128
+ENTITY	ship_via	char	4
+ENTITY	num_notes	int	
+ENTITY	allow_bo	char	1
+ENTITY	last_trans	datetime	
+ENTITY	allow_to_bin	char	1
+ENTITY	allow_inplace	char	1
+HAZARD_CODES	haz_code	char	3
+HAZARD_CODES	haz_desc	varchar	30
+HRECPTS	rec_number	int	
+HRECPTS	company	smallint	
+HRECPTS	trans_type	char	3
+HRECPTS	host_trans_num	char	20
+HRECPTS	wms_po_num	int	
+HRECPTS	packing_slip	char	22
+HRECPTS	asn_number	varchar	48
+HRECPTS	date_recvd	datetime	
+HRECPTS	recvd_by	char	12
+HRECPTS	sent_flag	tinyint	
+INV_BATCH	count_num	int	
+INV_BATCH	company	smallint	
+INV_BATCH	create_by	int	
+INV_BATCH	create_date	datetime	
+INV_BATCH	due_date	datetime	
+INV_BATCH	count_status	smallint	
+INV_BATCH	count_type	smallint	
+INV_ERROR	count_num	int	
+INV_ERROR	ex_type	smallint	
+INV_ERROR	last_bin	varchar	18
+INV_ERROR	this_bin	varchar	18
+INV_ERROR	upc	char	20
+INV_ERROR	p_l	char	6
+INV_ERROR	part_number	char	22
+INV_ERROR	qty	int	
+INV_SCAN	count_num	int	
+INV_SCAN	count_line	int	
+INV_SCAN	userId	int	
+INV_SCAN	whse_loc	varchar	18
+INV_SCAN	bin_type	char	1
+INV_SCAN	shadow	int	
+INV_SCAN	qty	int	
+INV_SCAN	uom	char	3
+INV_SCAN	bin_avail	int	
+INV_SCAN	bin_alloc	int	
+INV_SCAN	qty_avail	int	
+INV_SCAN	qty_alloc	int	
+INV_SCAN	line_status	smallint	
+INV_SCAN	reason	varchar	40
+INV_USERS	count_num	int	
+INV_USERS	userId	int	
+INV_USERS	last_bin	char	8
+INV_USERS	last_access	datetime	
+INV_USERS	scan_count	int	
+ITEMPULL	ord_num	int	
+ITEMPULL	line_num	int	
+ITEMPULL	pull_num	smallint	
+ITEMPULL	user_id	int	
+ITEMPULL	company	smallint	
+ITEMPULL	shadow	int	
+ITEMPULL	zone	char	3
+ITEMPULL	whse_loc	varchar	18
+ITEMPULL	qtytopick	int	
+ITEMPULL	qty_picked	int	
+ITEMPULL	uom_picked	char	3
+ITEMPULL	qty_verified	int	
+ITEMPULL	totes	varchar	40
+ITEMPULL	zero_picked	tinyint	
+ITEMPULL	zpuser	int	
+ITEMS	ord_num	int	
+ITEMS	line_num	int	
+ITEMS	shadow	int	
+ITEMS	p_l	char	6
+ITEMS	part_number	varchar	22
+ITEMS	part_desc	varchar	30
+ITEMS	uom	char	3
+ITEMS	qty_ord	int	
+ITEMS	qty_ship	int	
+ITEMS	qty_bo	int	
+ITEMS	qty_avail	int	
+ITEMS	min_ship_qty	int	
+ITEMS	case_qty	int	
+ITEMS	inv_code	char	1
+ITEMS	line_status	smallint	
+ITEMS	hazard_id	char	3
+ITEMS	zone	char	3
+ITEMS	whse_loc	varchar	18
+ITEMS	qty_in_primary	int	
+ITEMS	num_messg	smallint	
+ITEMS	part_weight	decimal	
+ITEMS	part_subline	char	3
+ITEMS	part_category	char	4
+ITEMS	part_group	char	5
+ITEMS	part_class	char	3
+ITEMS	item_pulls	smallint	
+ITEMS	specord_num	varchar	20
+ITEMS	inv_comp	smallint	
+MOBCARRIER	country	char	3
+MOBCARRIER	carrier	char	20
+MOBCARRIER	SMS	varchar	30
+MOBCARRIER	MMS	varchar	30
+NEEDUPC	shadow	int	
+NEEDUPC	upc_status	tinyint	
+NEEDUPC	upc_scanned	varchar	24
+NEEDUPC	upc_qty	smallint	
+NOUPC	noupc_id	int	
+NOUPC	source	varchar	3
+NOUPC	problem	varchar	10
+NOUPC	userId	int	
+NOUPC	refnum	varchar	20
+NOUPC	shadow	int	
+NOUPC	bin	varchar	18
+NOUPC	qty	int	
+NOUPC	occurred	datetime	
+NOUPC	item_status	smallint	
+ORDERS	order_num	int	
+ORDERS	company	smallint	
+ORDERS	order_type	char	2
+ORDERS	host_order_num	varchar	20
+ORDERS	customer_id	varchar	20
+ORDERS	cust_po_num	varchar	20
+ORDERS	enter_by	varchar	15
+ORDERS	enter_date	datetime	
+ORDERS	wms_date	datetime	
+ORDERS	pic_release	datetime	
+ORDERS	pic_done	datetime	
+ORDERS	wms_complete	datetime	
+ORDERS	date_required	datetime	
+ORDERS	priority	smallint	
+ORDERS	ship_complete	char	1
+ORDERS	order_stat	smallint	
+ORDERS	num_lines	int	
+ORDERS	spec_order_num	varchar	20
+ORDERS	mdse_type	smallint	
+ORDERS	ship_via	char	4
+ORDERS	conveyor	varchar	20
+ORDERS	drop_ship_flag	tinyint	
+ORDERS	special_instr	varchar	24
+ORDERS	shipping_instr	varchar	24
+ORDERS	zones	varchar	128
+ORDERS	o_num_pieces	int	
+ORDERS	messg	text	65535
+ORDERS	track_recs	smallint	
+ORDMESSG	order_num	int	
+ORDMESSG	line_num	int	
+ORDMESSG	message_num	smallint	
+ORDMESSG	message	varchar	255
+ORDPACK	order_num	int	
+ORDPACK	carton_num	smallint	
+ORDPACK	line_num	smallint	
+ORDPACK	shadow	int	
+ORDPACK	qty	int	
+ORDPACK	uom	char	3
+ORDQUE	order_num	int	
+ORDQUE	que_key	char	3
+ORDQUE	que_data	varchar	255
+ORDTOTE	order_num	int	
+ORDTOTE	tote_id	int	
+ORDTOTE	last_zone	char	3
+ORDTOTE	last_loc	char	18
+ORDTOTE	tote_status	smallint	
+ORDTRACK	order_num	int	
+ORDTRACK	line_num	smallint	
+ORDTRACK	user_id	int	
+ORDTRACK	track_type	char	3
+ORDTRACK	zone	char	3
+ORDTRACK	num_lines	int	
+PACKSCAN	ord_number	int	
+PACKSCAN	line_num	int	
+PACKSCAN	shadow	int	
+PACKSCAN	qty_scan	int	
+PACKSCAN	checker	int	
+PACKSCAN	scan_line	int	
+PACKSCAN	scan_tote	int	
+PACKSCAN	uom	char	3
+PARTCLASS	class_id	char	3
+PARTCLASS	class_desc	char	30
+PARTGROUPS	pgroup_id	char	10
+PARTGROUPS	pgroup_desc	char	30
+PARTHIST	paud_num	int	
+PARTHIST	paud_id	int	
+PARTHIST	paud_shadow	int	
+PARTHIST	paud_company	smallint	
+PARTHIST	paud_date	datetime	
+PARTHIST	paud_source	varchar	10
+PARTHIST	paud_user	int	
+PARTHIST	paud_ref	varchar	20
+PARTHIST	paud_ext_ref	varchar	20
+PARTHIST	paud_type	char	3
+PARTHIST	paud_qty	int	
+PARTHIST	paud_uom	char	3
+PARTHIST	paud_floc	varchar	18
+PARTHIST	paud_tloc	varchar	18
+PARTHIST	paud_prev_qty	int	
+PARTHIST	paud_inv_code	char	1
+PARTHIST	paud_price	decimal	
+PARTHIST	paud_core_price	decimal	
+PARTHIST	paud_qty_core	int	
+PARTHIST	paud_qty_def	int	
+PARTS	p_l	char	3
+PARTS	part_number	char	22
+PARTS	part_desc	char	30
+PARTS	part_long_desc	char	60
+PARTS	unit_of_measure	char	3
+PARTS	part_seq_num	int	
+PARTS	part_subline	char	3
+PARTS	part_category	char	4
+PARTS	part_group	char	10
+PARTS	part_class	char	3
+PARTS	date_added	datetime	
+PARTS	lmaint_date	datetime	
+PARTS	serial_num_flag	smallint	
+PARTS	part_status	char	1
+PARTS	special_instr	char	30
+PARTS	hazard_id	char	3
+PARTS	kit_flag	smallint	
+PARTS	cost	decimal	
+PARTS	core	decimal	
+PARTS	core_group	char	3
+PARTS	part_returnable	char	1
+PARTS	shadow_number	int	
+PARTS	part_weight	decimal	
+PARTUOM	shadow	int	
+PARTUOM	company	smallint	
+PARTUOM	uom	char	3
+PARTUOM	uom_qty	int	
+PARTUOM	uom_length	smallint	
+PARTUOM	uom_width	smallint	
+PARTUOM	uom_height	smallint	
+PARTUOM	uom_weight	decimal	
+PARTUOM	uom_volume	decimal	
+PARTUOM	upc_code	char	25
+PHYSDTL	phys_num	int	
+PHYSDTL	line_num	int	
+PHYSDTL	shadow	int	
+PHYSDTL	location	char	18
+PHYSDTL	loc_type	char	1
+PHYSDTL	qty_avail	int	
+PHYSDTL	qty_alloc	int	
+PHYSDTL	counted1	int	
+PHYSDTL	recount	int	
+PHYSDTL	last_user	int	
+PHYSDTL	pd_status	tinyint	
+PHYSHDR	phys_num	int	
+PHYSHDR	company	int	
+PHYSHDR	create_date	datetime	
+PHYSHDR	num_items	int	
+PHYSHDR	phys_status	tinyint	
+PHYSHDR	start_date	datetime	
+PHYSHDR	end_date	datetime	
+PHYSUSER	phys_num	int	
+PHYSUSER	user_id	int	
+PHYSUSER	last_action	datetime	
+PHYSUSER	bins_visited	int	
+PHYSUSER	uniq_parts	int	
+POHEADER	company	smallint	
+POHEADER	wms_po_num	int	
+POHEADER	host_po_num	varchar	30
+POHEADER	po_type	char	1
+POHEADER	vendor	char	10
+POHEADER	po_date	datetime	
+POHEADER	num_lines	int	
+POHEADER	po_status	smallint	
+POHEADER	bo_flag	tinyint	
+POHEADER	num_messages	smallint	
+POHEADER	est_deliv_date	datetime	
+POHEADER	ship_via	char	6
+POHEADER	sched_date	datetime	
+POHEADER	xdock	tinyint	
+POHEADER	disp_comment	tinyint	
+POHEADER	comment	varchar	128
+POHEADER	customer_id	char	12
+POHEADER	ordernum	int	
+POHEADER	container	varchar	15
+POHEADER	created_by	int	
+POITEMS	poi_po_num	int	
+POITEMS	poi_line_num	int	
+POITEMS	shadow	int	
+POITEMS	p_l	char	3
+POITEMS	part_number	char	22
+POITEMS	part_desc	char	30
+POITEMS	uom	char	3
+POITEMS	qty_ord	int	
+POITEMS	qty_recvd	int	
+POITEMS	qty_bo	int	
+POITEMS	qty_cancel	int	
+POITEMS	mdse_price	decimal	
+POITEMS	core_price	decimal	
+POITEMS	weight	decimal	
+POITEMS	volume	decimal	
+POITEMS	case_uom	char	3
+POITEMS	case_qty	int	
+POITEMS	poi_status	tinyint	
+POITEMS	vendor_ship_qty	int	
+POITEMS	packing_slip	char	22
+POITEMS	tracking_num	char	22
+POITEMS	bill_lading	char	22
+POITEMS	container_id	char	15
+POITEMS	carton_id	char	10
+POITEMS	line_type	char	1
+PRINTERS	lpt_number	smallint	
+PRINTERS	lpt_description	char	30
+PRINTERS	lpt_company	smallint	
+PRINTERS	lpt_pathname	char	128
+PRINTERS	lpt_type	char	20
+PRINTERS	lpt_copy_code	char	4
+PRINTERS	lpt_prompt	char	15
+PRODLINE	pl_code	char	6
+PRODLINE	pl_company	smallint	
+PRODLINE	pl_desc	char	30
+PRODLINE	pl_vend_code	char	10
+PRODLINE	pl_perfered_zone	char	3
+PRODLINE	pl_perfered_aisle	char	4
+PRODLINE	pl_date_added	datetime	
+PRODLINE	pl_num_notes	int	
+RCPT_BATCH	batch_num	int	
+RCPT_BATCH	user_id	int	
+RCPT_BATCH	batch_status	smallint	
+RCPT_BATCH	batch_date	datetime	
+RCPT_BATCH	batch_company	smallint	
+RCPT_BATCH	batch_type	smallint	
+RCPT_BATCH	batch_to	char	1
+RCPT_INWORK	wms_po_num	int	
+RCPT_INWORK	batch_num	int	
+RCPT_INWORK	packing_slip	varchar	32
+RCPT_SCAN	batch_num	int	
+RCPT_SCAN	line_num	smallint	
+RCPT_SCAN	pkgUOM	char	3
+RCPT_SCAN	scan_upc	char	25
+RCPT_SCAN	po_number	int	
+RCPT_SCAN	po_line_num	int	
+RCPT_SCAN	scan_status	smallint	
+RCPT_SCAN	scan_user	int	
+RCPT_SCAN	pack_id	char	18
+RCPT_SCAN	shadow	int	
+RCPT_SCAN	partUOM	char	3
+RCPT_SCAN	line_type	char	1
+RCPT_SCAN	pkgQty	int	
+RCPT_SCAN	scanQty	int	
+RCPT_SCAN	totalQty	int	
+RCPT_SCAN	timesScanned	smallint	
+RCPT_SCAN	recv_to	char	1
+RCPT_SCAN	totalOrd	int	
+RCPT_SCAN	qty_stockd	int	
+RCPT_TOTE	rcpt_num	int	
+RCPT_TOTE	tote_id	int	
+RCPT_TOTE	rcpt_status	smallint	
+RCPT_TOTE	last_zone	char	3
+RCPT_TOTE	last_loc	char	18
+RCPT_TOTE	target_zone	char	3
+RCPT_TOTE	target_aisle	smallint	
+RCPT_USER	batch_num	int	
+RCPT_USER	user_id	int	
+RCPT_USER	user_status	smallint	
+RCPT_USER	user_action	char	3
+RCPT_USER	last_action	datetime	
+REASONS	reason_code	char	3
+REASONS	reason_desc	char	30
+REASONS	host_reason	varchar	30
+RF_MENU	menu_num	smallint	
+RF_MENU	menu_line	smallint	
+RF_MENU	menu_desc	varchar	40
+RF_MENU	menu_image	varchar	64
+RF_MENU	menu_url	varchar	128
+RF_MENU	menu_priv	smallint	
+RF_MENU	menu_target	varchar	10
+SHIPVIA	via_code	char	4
+SHIPVIA	via_desc	char	30
+SHIPVIA	via_SCAC	char	4
+SHIPVIA	pack_rescan	tinyint	
+SHIPVIA	drop_zone	char	3
+SUBLINES	p_l	char	3
+SUBLINES	subline	char	3
+SUBLINES	subline_desc	char	30
+TASKS	task_id	int	
+TASKS	task_type	char	3
+TASKS	task_date	datetime	
+TASKS	task_status	tinyint	
+TASKS	id_num	int	
+TASKS	user_id	int	
+TASKS	tote_id	int	
+TASKS	last_zone	char	3
+TASKS	last_loc	char	18
+TASKS	target_zone	char	3
+TASKS	target_aisle	smallint	
+TASKS	start_time	datetime	
+TASKS	end_time	datetime	
+TOTEDTL	tote_id	int	
+TOTEDTL	tote_item	smallint	
+TOTEDTL	tote_shadow	int	
+TOTEDTL	tote_qty	int	
+TOTEDTL	tote_uom	char	3
+TOTEHDR	tote_id	int	
+TOTEHDR	tote_code	varchar	18
+TOTEHDR	tote_company	smallint	
+TOTEHDR	tote_status	tinyint	
+TOTEHDR	tote_location	varchar	18
+TOTEHDR	tote_lastused	datetime	
+TOTEHDR	num_items	int	
+TOTEHDR	tote_type	char	3
+TOTEHDR	tote_ref	int	
+UOMCODES	uom_code	char	3
+UOMCODES	uom_desc	char	30
+UOMCODES	uom_inv_code	char	1
+UPCLOG	noupc_id	int	
+UPCLOG	source	varchar	3
+UPCLOG	upc	varchar	20
+UPCLOG	userId	int	
+UPCLOG	shadow	int	
+UPCLOG	qty	int	
+UPCLOG	occurred	timestamp	
+UPCLOG	upc_status	smallint	
+USERPID	user_id	int	
+USERPID	remote_address	varchar	32
+USERPID	last_url	varchar	255
+USERPID	device_type	varchar	255
+VENDORS	vendor	varchar	20
+VENDORS	name	varchar	40
+VENDORS	addr1	varchar	40
+VENDORS	addr2	varchar	40
+VENDORS	city	varchar	25
+VENDORS	state	char	2
+VENDORS	zip	char	10
+VENDORS	ctry	char	3
+VENDORS	contact	varchar	30
+VENDORS	phone	varchar	20
+VENDORS	email	varchar	128
+VENDORS	num_notes	int	
+VENDORS	last_rcpt	datetime	
+VENDORS	allow_bo	char	1
+VENDORS	allow_to_bin	char	1
+VENDORS	allow_inplace	char	1
+WEB_GRAPHICS	image_url	varchar	64
+WEB_GROUPS	group_id	smallint	
+WEB_GROUPS	group_desc	varchar	32
+WEB_MENU	menu_num	smallint	
+WEB_MENU	menu_line	smallint	
+WEB_MENU	menu_desc	varchar	40
+WEB_MENU	menu_image	varchar	64
+WEB_MENU	menu_url	varchar	128
+WEB_MENU	menu_priv	smallint	
+WEB_MENU	menu_target	varchar	10
+WEB_THEMES	theme_id	int	
+WEB_THEMES	theme_desc	varchar	30
+WEB_THEMES	theme_path	varchar	64
+WEB_USERS	user_id	int	
+WEB_USERS	username	varchar	16
+WEB_USERS	passwd	varchar	16
+WEB_USERS	first_name	varchar	20
+WEB_USERS	last_name	varchar	24
+WEB_USERS	priv_from	tinyint	
+WEB_USERS	priv_thru	tinyint	
+WEB_USERS	sales_rep	smallint	
+WEB_USERS	company_num	smallint	
+WEB_USERS	home_menu	smallint	
+WEB_USERS	status_flag	char	1
+WEB_USERS	group_id	smallint	
+WEB_USERS	theme_id	decimal	
+WEB_USERS	operator	smallint	
+WEB_USERS	host_user_id	varchar	12
+WHSEBINS	wb_company	smallint	
+WHSEBINS	wb_location	char	18
+WHSEBINS	wb_zone	char	3
+WHSEBINS	wb_aisle	char	4
+WHSEBINS	wb_section	char	3
+WHSEBINS	wb_level	char	3
+WHSEBINS	wb_subin	char	3
+WHSEBINS	wb_width	smallint	
+WHSEBINS	wb_depth	smallint	
+WHSEBINS	wb_height	smallint	
+WHSEBINS	wb_volume	decimal	
+WHSEBINS	wb_pick	tinyint	
+WHSEBINS	wb_recv	tinyint	
+WHSEBINS	wb_status	char	1
+WHSELOC	whs_company	smallint	
+WHSELOC	whs_location	varchar	18
+WHSELOC	whs_shadow	int	
+WHSELOC	whs_code	char	2
+WHSELOC	whs_qty	int	
+WHSELOC	whs_uom	char	3
+WHSELOC	whs_alloc	int	
+WHSEQTY	ms_shadow	int	
+WHSEQTY	ms_company	smallint	
+WHSEQTY	primary_bin	char	18
+WHSEQTY	qty_avail	int	
+WHSEQTY	qty_alloc	int	
+WHSEQTY	qty_putaway	int	
+WHSEQTY	qty_overstk	int	
+WHSEQTY	qty_on_order	int	
+WHSEQTY	qty_on_vendbo	int	
+WHSEQTY	qty_on_custbo	int	
+WHSEQTY	qty_defect	int	
+WHSEQTY	qty_core	int	
+WHSEQTY	max_shelf	int	
+WHSEQTY	minimum	int	
+WHSEQTY	maximum	int	
+WHSEQTY	cost	decimal	
+WHSEQTY	core	decimal	
+WHSEZONES	zone_company	smallint	
+WHSEZONES	zone_type	char	3
+WHSEZONES	zone	char	3
+WHSEZONES	zone_desc	char	30
+WHSEZONES	display_seq	tinyint	
+WHSEZONES	is_pickable	tinyint	
+WHSEZONES	zone_color	char	7
+WMSCOMMERR	errId	int	
+WMSCOMMERR	utcDate	datetime	
+WMSCOMMERR	recordType	varchar	20
+WMSCOMMERR	errStatus	smallint	
+WMSCOMMERR	errCode	smallint	
+WMSCOMMERR	retryTimes	smallint	
+WMSCOMMERR	lastRetry	datetime	
+WMSCOMMERR	payload	text	65535
+WMSCOMMERR	response	text	65535
+WMSERROR	errId	int	
+WMSERROR	utcDate	datetime	
+WMSERROR	recordType	varchar	6
+WMSERROR	fileName	varchar	64
+WMSERROR	rowNum	smallint	
+WMSERROR	docNum	varchar	20
+WMSERROR	message	text	65535
+WMSERROR	rowData	text	65535
+WMSLOCK	tableName	varchar	48
+WMSLOCK	lockRow	varchar	255
+WMSLOCK	operation	varchar	10
+WMSLOCK	userId	int	
+WMSLOCK	dateAdded	datetime	
+coptions	cop_company	smallint	
+coptions	cop_option	smallint	
+coptions	copt_desc	varchar	50
+coptions	cop_flag	varchar	128
+coptions	copt_cat	varchar	40
+shipLabel	order_num	int	
+shipLabel	carton_num	smallint	
+shipLabel	host_order_num	varchar	20
+shipLabel	customer_id	varchar	20
+shipLabel	cust_po_num	varchar	20
+shipLabel	company_number	smallint	
+shipLabel	company_name	char	34
+shipLabel	company_address	char	34
+shipLabel	company_city	char	30
+shipLabel	company_state	char	2
+shipLabel	company_zip	char	10
+shipLabel	priority	smallint	
+shipLabel	num_lines	int	
+shipLabel	ship_via	char	4
+shipLabel	special_instr	varchar	24
+shipLabel	shipping_instr	varchar	24
+shipLabel	name	varchar	40
+shipLabel	addr1	varchar	40
+shipLabel	addr2	varchar	40
+shipLabel	city	varchar	25
+shipLabel	state	char	2
+shipLabel	zip	char	10
+shipLabel	ctry	char	3
+tmp_PLUPC	p_l	char	3
+tmp_PLUPC	pl_count	bigint	
+tmp_PLUPC	upc_count	int	
+tmp_dupe_upc	upc_code	char	25
+web_usergrp	user_id	int	
+web_usergrp	username	varchar	16
+web_usergrp	passwd	varchar	16
+web_usergrp	first_name	varchar	20
+web_usergrp	last_name	varchar	24
+web_usergrp	priv_from	tinyint	
+web_usergrp	priv_thru	tinyint	
+web_usergrp	sales_rep	smallint	
+web_usergrp	company_num	smallint	
+web_usergrp	home_menu	smallint	
+web_usergrp	status_flag	char	1
+web_usergrp	group_id	smallint	
+web_usergrp	group_desc	varchar	32
+web_usergrp	theme_id	decimal	
+web_usergrp	operator	smallint	
+web_usergrp	host_user_id	varchar	12

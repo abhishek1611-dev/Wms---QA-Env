@@ -1,0 +1,232 @@
+/* ============================= */
+/* Table Header Sort Icons       */
+/* ============================= */
+
+/* Hide default DataTables sort indicators */
+
+#inventoryTable thead th .dt-column-order {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Default sortable state */
+#inventoryTable thead th.dt-orderable-asc,
+#inventoryTable thead th.dt-orderable-desc {
+  position: relative;
+  padding-right: 30px !important;
+  background-image: url("<?php echo $wmsAssets; ?>/images/table-sort.png") !important;
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 16px 16px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Ascending */
+#inventoryTable thead th.dt-ordering-asc {
+  background-image: url("<?php echo $wmsAssets; ?>/images/table-sort.png") !important;
+}
+
+/* Descending */
+#inventoryTable thead th.dt-ordering-desc {
+  background-image: url("<?php echo $wmsAssets; ?>/images/table-sort.png") !important;
+}
+
+/* Table Body Cells */
+#inventoryTable tbody td {
+  color: #212529;
+  font-size: 14px;
+}
+
+/* ============================= */
+/* Filter Modal Styles           */
+/* ============================= */
+
+body {
+  background: #f6f7fb;
+}
+
+.inventoryDetails-filter-modal {
+  width: 100%;
+  border-radius: 9px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+  background: #fff;
+  padding: 16px 18px 24px 18px;
+  border: 1px solid #f4f4f4;
+}
+
+.inventoryDetails-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  /* opacity: 0; */
+  transform: translateY(-10px);
+  transition: all 0.25s ease;
+}
+.inventoryDetails-filter-row.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.inventoryDetails-cross-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #888;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.inventoryDetails-add-filter-btn {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 12px;
+  color: #333;
+}
+.inventoryDetails-add-filter-btn i {
+  font-size: 1.2rem;
+  margin-right: 7px;
+}
+
+.inventoryDetails-btn-group {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.inventoryDetails-no-filters {
+  color: #b2b2b2;
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.inventoryDetails-filter-row select,
+.inventoryDetails-filter-row input {
+  min-width: 100px;
+  font-size: 14px;
+}
+.inventoryDetails-filter-row input[type="text"] {
+  height: 32px;
+  padding: 0 8px;
+}
+
+/* Start EmployeeStatistics css  */
+ /* Custom styles */
+ .employee_statistics-card {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.employee_statistics-icon {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #fff;
+  margin-right: 15px;
+}
+
+.employee_statistics-content h4 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.employee_statistics-content p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Colors */
+.employee_statistics-yellow {
+  background-color: #f4b400;
+}
+
+.employee_statistics-green {
+  background-color: #34a853;
+}
+
+/* Ipad css */
+.employee_statistics-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-number {
+  font-weight: bold;
+  font-size: 20px;
+  /* desktop default */
+  margin-bottom: 0.25rem;
+}
+
+.stat-text {
+  font-size: 14px;
+  color: #555;
+  margin: 0;
+}
+
+/* iPad and tablets */
+@media (max-width: 992px) {
+  .stat-number {
+      font-size: 18px;
+  }
+
+  .stat-text {
+      font-size: 13px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 576px) {
+  .stat-number {
+      font-size: 16px;
+  }
+
+  .stat-text {
+      font-size: 12px;
+  }
+}
+
+@media (max-width: 992px) {
+
+  /* Bootstrap md breakpoint */
+  .employee_statistics-icon {
+      width: 48px;
+      height: 48px;
+      font-size: 22px;
+      margin-right: 12px;
+  }
+}
+
+/* Reduce further on mobile */
+@media (max-width: 576px) {
+
+  /* Bootstrap sm breakpoint */
+  .employee_statistics-icon {
+      width: 40px;
+      height: 40px;
+      font-size: 18px;
+      margin-right: 8px;
+  }
+}
+/* End EmployeeStatistics css  */

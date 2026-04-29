@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <script src="/jq/vue_2.6.14_min.js"></script>
+<div id="app">
+  <h2>Phone number</h2>
+   <input v-model="company_phone" type="text" @input="acceptNumber">
+</div>
+    <script type="text/javascript">
+        new Vue({
+  el: "#app",
+  data: {
+    company_phone: ''
+  },
+  methods: {
+    acceptNumber() {
+        var x = this.company_phone.replace(/\D/g, '').match(/(\d{0,3})(\d{0,3})(\d{0,4})/);
+  this.company_phone = !x[2] ? x[1] : '(' + x[1] + ') ' + x[2] + (x[3] ? '-' + x[3] : '');
+    }
+  }
+})
+    </script>
+</body>
+</html>

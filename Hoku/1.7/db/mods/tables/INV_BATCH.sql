@@ -1,0 +1,6 @@
+ALTER TABLE INV_BATCH ADD COLUMN is_deleted INT DEFAULT 0;
+
+-- Nov 13
+
+ALTER TABLE `INV_BATCH`
+ADD COLUMN `is_recount_first_time` int DEFAULT 0;

@@ -1,0 +1,253 @@
+ /* Styles for the DataTable */
+ #inventoryTable {
+  border-collapse: collapse; /* Ensures borders are collapsed */
+  /* table-layout: fixed; Use fixed layout */
+  width: 100%; /* Make sure the table takes full width */
+}
+
+#inventoryTable th, 
+#inventoryTable td {
+  padding: 8px 10px; /* Padding for table cells */
+  border: 1px solid #00000026; /* Border for table cells */
+  
+  text-align: left; /* lefting text */
+  overflow: hidden; /* Prevent overflow of text */
+  white-space: nowrap; /* Prevent text wrapping */
+  text-overflow: ellipsis; /* Show ellipsis for overflowed text */
+ 
+}
+
+/* Optional: Style for the header specifically */
+#inventoryTable th {
+  border-top-color: rgba(0, 0, 0, 0.15); /* Top border color for header */
+  border-top-style: solid; /* Top border style for header */
+  border-top-width: 1px; /* Top border width for header */
+  background-color: #f8f9fa; /* Light background color for header */
+}
+
+/* Set specific widths for columns */
+#inventoryTable th:nth-child(1) { width: 120px; } /* Action column */
+#inventoryTable th:nth-child(2) { width: 100px; }  /* ID column */
+#inventoryTable th:nth-child(3) { width: 350px; } /* Description column */
+#inventoryTable th:nth-child(4) { width: 170px; } /* Items to Count column */
+#inventoryTable th:nth-child(5) { width: 170px; } /* Scanned Count column */
+#inventoryTable th:nth-child(6) { width: 180px; } /* Remaining Count column */
+#inventoryTable th:nth-child(7) { width: 200px; } /* Status column */
+#inventoryTable th:nth-child(8) { width: 200px; } /* Assigned User column */
+#inventoryTable th:nth-child(9) { width: 150px; } /* Count By column */
+#inventoryTable th:nth-child(10) { width: 200px; }/* Bin/PL Range column */
+#inventoryTable th:nth-child(11) { width: 150px; }/* Bin Zone column */
+#inventoryTable th:nth-child(12) { width: 100px; }/* Product Class column */
+#inventoryTable th:nth-child(13) { width: 100px; }/* Part Category column */
+#inventoryTable th:nth-child(14) { width: 150px; }/* Create Date column */
+#inventoryTable th:nth-child(15) { width: 150px; }/* Due Date column */
+
+.btn-custom-upcoming {
+    background-color: #1593A0 !important;
+      /* Custom background color */
+      border-color: #1593A0 !important;
+      /* Custom border color */
+    color: #fff;
+    font-weight: 500; /* Text color */
+}
+
+.btn-custom-upcoming:hover {
+   color: #000;
+   font-weight: 500; /* Darker shade on hover */
+}
+
+.btn-custom-progress {
+ width: 130px;
+    color: #fff;
+    background-color: #E4BB23 !important;
+      border-color: #E4BB23 !important;
+      color: #fff;
+      font-weight: 500;
+}
+.btn-custom-progress:hover {
+   /* color: #000; */
+   font-weight: 500; /* Darker shade on hover */
+}
+
+.btn-custom-recount {
+    background-color: #9747FF !important;
+      /* Custom background color */
+      border-color: #9747FF !important;
+      /* Custom border color */
+    color: #fff;
+    font-weight: 500; /* Text color */
+}
+
+.btn-custom-recount:hover {
+   color: #000;
+   font-weight: 500; /* Darker shade on hover */
+}
+
+.btn-custom-error {
+    background-color: #FF4144 !important;
+      /* Custom background color */
+      border-color: #FF4144 !important;
+      /* Custom border color */
+    color: #fff;
+    font-weight: 500; /* Text color */
+}
+.btnviewclass {
+  background-color: #3955B8 !important;
+  border-color: #3955B8;
+}
+.btn-custom-error:hover {
+   color: #000;
+   font-weight: 500; /* Darker shade on hover */
+}
+
+.btn-custom-complete {
+    background-color: #17B117 !important;
+      /* Custom background color */
+      border-color: #17B117 !important;
+      /* Custom border color */
+    color: #fff;
+    font-weight: 500; /* Text color */
+}
+
+.btn-custom-complete:hover {
+   color: #000;
+   font-weight: 500; /* Darker shade on hover */
+}
+
+.card-with-border {
+    display: flex;
+    align-items: left;
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    position: relative;
+    background-color: #fff;
+    height: 100%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .card-with-border .left-border {
+    width: 8px;
+    height: 100%;
+    border-radius: 10px 0 0 10px;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+
+  /* Border Colors */
+  .border-yellow {
+    background: #E4BB23;
+  }
+
+  .border-purple {
+    background: #9747FF;
+  }
+
+  .border-red {
+    background: #FF4144;
+  }
+
+  .border-teal {
+    background: #1593A0;
+  }
+
+  .border-pink {
+    background: #17B117;
+  }
+
+  .border-blue {
+    background: #4293B6;
+  }
+
+  .card-content {
+    margin-left: 1.5rem;
+  }
+
+  .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-subtitle {
+    font-size: 0.9rem;
+    color: #6c757d;
+  }
+
+  .card-value {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-left: auto;
+  }
+
+  /* Remove underline from all links */
+a {
+    text-decoration: none; /* Removes the underline */
+}
+
+/* Optional: Add hover effect if desired */
+a:hover {
+    text-decoration: none; /* Add underline on hover for better UX */
+}
+
+.table-container {
+  margin: 20px; /* Add some margin around the container */
+}
+
+/* Optional: Set a max width for the table */
+
+/* Optional: Adjust font size or padding */
+.table th, .table td {
+  padding: 10px; /* Adjust padding for better spacing */
+  font-size: 14px; /* Adjust font size if needed */
+}
+.top-dashboard-card{
+  width: 320px;  
+  height: auto;
+}
+
+.top-dashboard-card .card-title{
+font-size: 16px;
+}
+
+.top-dashboard-card .card-value{
+  font-size: 18px;
+  }
+
+.top-dashboard-card .card-subtitle{
+  font-size: 14px;
+}
+
+/* just added jan30 */
+
+/* .span1 {
+  background-color: lightgray;
+  width: 220px;
+}
+
+*/
+.negative-variance {
+  background-color: lightgrey;
+
+  color: black;
+
+}
+
+#countId {
+  font-size: 16px;
+}
+/* review screen swal css */
+.toast-small-swal {
+  width: 380px !important;
+  height: 315px !important;
+  font-size: 14px !important;
+}
+
+/* For Assign User Confirmation Swal */
+.confirm-small-swal {
+  width: 480px !important;
+  height: 312px !important;
+  font-size: 14px !important;
+  margin-top: 84px;
+}

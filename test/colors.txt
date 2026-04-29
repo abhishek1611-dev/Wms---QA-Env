@@ -1,0 +1,7 @@
+Yellow	(AltDataTD)	#FFFF99
+Green	(Alt4DataTD)	#D1FADB
+Gray	(Alt3DataTD)	#D0D0D0
+Blue	(Alt5DataTD)	#B3E0FF
+Orange	(Alt6DataTD)	#FFD9B3
+Red	(Alt2DataTD)	#FFAAAA
+Purple	(Alt7DataTD)	#E699FF

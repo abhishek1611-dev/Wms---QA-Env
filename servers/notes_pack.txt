@@ -1,0 +1,14 @@
+Packing
+Display Container# for order and button for new container
+
+Add Pack It button where scan verify tote is
+
+scenario 1)
+Should be Pack in new container or pack it last container
+if clicked, releaseTote for tote#
+if pack in last container
+...
+
+Scenario 2)
+Pack it adds to exiting container or a new Container if empty
+User clicks new container if 

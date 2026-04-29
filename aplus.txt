@@ -1,0 +1,10 @@
+7/26 BUR->DAL 2754 leave:12:15 arr:6:45 pm $: 291
+7/28 DAL->BUR 2890/1956 : 4:55 arr: 8:15pm $: 243
+
+8/02 BUR->DAL 2754 leave:12:15 arr:6:45 pm $: 239
+8/04 DAL->BUR 1426 leave: 4:55 arr: 7:10pm $: 386
+
+
+
+
+

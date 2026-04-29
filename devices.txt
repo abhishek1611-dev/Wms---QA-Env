@@ -1,0 +1,11 @@
+Screen Sizes
+
+Janam XT30
+5.0"  720 x 1280 pixels, 294 ppi
+My resolution is; 360 x 640
+
+Datalogic X5
+My resolution is; 320 x 524
+
+
+

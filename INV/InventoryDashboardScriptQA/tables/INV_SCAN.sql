@@ -1,0 +1,16 @@
+ALTER TABLE `INV_SCAN`
+  ADD COLUMN `actual_count` INT DEFAULT NULL,
+  ADD COLUMN `cnt_source` TINYINT DEFAULT 0,
+  ADD COLUMN `first_count` INT DEFAULT -1,
+  ADD COLUMN `inv_scad_id` INT DEFAULT NULL,
+  ADD COLUMN `old_qty` INT DEFAULT 0,
+  ADD COLUMN `host_qty` INT DEFAULT 0,
+  ADD COLUMN `recount_flag` INT DEFAULT 0,
+  ADD COLUMN `assign_to` INT DEFAULT 0,
+  ADD COLUMN `is_approved` INT NOT NULL DEFAULT 0,
+  ADD COLUMN `count_status` INT NOT NULL DEFAULT 0,
+  ADD COLUMN `date_counted` DATETIME DEFAULT NULL,
+  ADD COLUMN `mark_as_counted` INT DEFAULT 0,
+  ADD COLUMN `new_recount_qty` INT DEFAULT 0,
+  ADD COLUMN `is_recount_first_time` INT DEFAULT 0,
+  MODIFY COLUMN `line_status` SMALLINT NOT NULL DEFAULT 0;

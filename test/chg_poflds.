@@ -1,0 +1,6 @@
+echo "changing qty_bo to qty_ship and qty_cancel to qty_stocked
+cd ..
+
+
+vim Inbound/in.php daemons/allocate.php include/cl_bins.php rf/recv_po.php rf/save_recv_po.php rf/snip.php servers/PICK_srv.php servers/PO_srv.php servers/RcptLine.php servers/WMS2ERP.php servers/updORDERS.php test/testOpenPO.php
+

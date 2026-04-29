@@ -1,0 +1,5 @@
+
+// 04/21/26 dse add chg_Bin.php
+require_once("{$wmsInclude}/chg_Bin.php");
+       // chg any bins that ddon't contain the part anymore (437)
+       $rc=chg_bin($db,$ord['company'],$ord["order_num"]);

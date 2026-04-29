@@ -1,0 +1,13 @@
+select p_l,part_number,alt_part_number,ABS(alt_type_code)
+from PARTS,ALTERNAT,WHSEQTY
+where p_l like "%"
+and alt_shadow_num = shadow_number
+and alt_type_code < 1
+and ms_shadow = shadow_number
+and (qty_avail <> 0
+or qty_alloc <> 0)
+order by p_l,part_number,alt_part_number
+;
+
+
+

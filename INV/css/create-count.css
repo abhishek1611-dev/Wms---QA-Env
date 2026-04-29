@@ -1,0 +1,137 @@
+
+
+        .modal-dialog {
+          
+            max-width: 60%;
+            /* Set the maximum width of the modal to 55% */
+        }
+ 
+      .btn-circle.btn-xl {
+    width: 70px;
+    height: 70px;
+    padding: 10px 16px;
+    border-radius: 35px;
+    font-size: 24px;
+    line-height: 1.33;
+}
+
+.btn-circle {
+    width: 30px;
+    height: 30px;
+    padding: 6px 0px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.42857;
+    background-color: grey;
+}
+
+/* Ensure table headers and body columns align with auto width */
+.table th, .table td {
+    white-space: nowrap; /* Prevent text from wrapping */
+    overflow: hidden; /* Hide overflow */
+    text-overflow: ellipsis; /* Add ellipsis for overflow text */
+}
+/* .table-responsive {
+    max-height: 290px; 
+    overflow-y: auto; 
+} */
+
+.import-table-main td,th,p,span{
+    font-size: 15px;
+}
+
+.autocomplete-list {
+    display: none; /* Initially hidden */
+    max-height: 154px !important; /* Limit height */
+    width:230px !important;
+    overflow-y: auto; 
+    border: 1px solid #ddd; /* Border around dropdown */
+    position: absolute; /* Position it absolutely */
+    background-color: white; /* Background color */
+    z-index: 1000; /* Ensure it is above other elements */
+    width: calc(100% - 2px); /* Match width with input field */
+    margin-top: 0; /* Remove any margin */
+    padding: 0; /* Remove padding */
+}
+
+.autocomplete-list li {
+    padding: 8px; /* Space for each item */
+    cursor: pointer; /* Pointer cursor on hover */
+}
+
+.autocomplete-list li:hover {
+    background-color: #f0f0f0; /* Highlight on hover */
+}
+
+.tabulator-tooltip {
+    background-color: black !important;
+    color: white !important;
+    font-size: 16px !important;
+    /* Adjust font size */
+    padding: 8px !important;
+    /* Add some padding */
+    border-radius: 4px !important;
+    /* Rounded corners */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1) !important;
+    /* Subtle shadow */
+}
+/* just added createCount.php code */
+.required {
+    color: red;
+    /* Color for required fields */
+    font-weight: bold;
+}
+
+.note {
+    color: #555;
+    /* Color for notes */
+    font-size: 0.9em;
+    /* Slightly smaller font size for notes */
+}
+
+.table-bordered {
+    border: 1px solid #ddd;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.table-bordered th,
+.table-bordered td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.import-table-main {
+    margin-top: 20px;
+}
+
+.nav-tabs .nav-item .nav-link {
+    background-color: #DEE2E6;
+    color: #495057;
+    border: 1px solid #DEE2E6;
+}
+
+.nav-tabs .nav-item .nav-link.active {
+    background-color: #B0BACE;
+    color: #000;
+}
+
+.nav-tabs .nav-item .nav-link.active:hover {
+    background-color: #B0BACE;
+    color: #000;
+}
+
+.nav-tabs .nav-item .nav-link:hover {
+    background-color: #CCF5FF;
+    border-top: 1px solid black;
+    border-radius: 5px 5px 0px 0px;
+    border-right: 1px solid black;
+    border-left: 1px solid black;
+}
+
+/* toast css for approve to count status */
+.custom-toast {
+    margin-bottom: 150px; /* Set margin at the bottom */
+}

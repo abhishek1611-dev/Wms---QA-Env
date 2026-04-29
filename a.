@@ -1,0 +1,27 @@
+| Directory        | Description                                        |
+| ---------------- | -------------------------------------------------- |
+| . | Main directory (access in Browser http://{ip address or domain}/wms/)
+| IC | Inventory Control Programs
+| Inbound | Inbound (Receiving Desktop Programs)
+| Outbound | Outboud (Sales Orders, Transfers, Debits Desktop programs)
+| RPTS | Reports
+| STD | Standard useful template to copy into your code
+| SYS | System Maintenance Desktop programs
+| Themes | Themes to control Desktop appearance
+| WHSE | Warehouse Maintenance Programs
+|  assets/css | Css Files
+|  *assets/docs | User Documentation
+|  assets/help | User Help Files
+|  assets/images | Images used by downloaded packages
+|  assets/js | Downloaded js packages used
+|  assets/pdf | Generate PDF file classes
+|  assets/plugins | Supporting plugins required for js and css
+|  assets/sounds | Sounds used in the site
+| daemons | Backgound programs
+| images | Images used in the site
+| include | Classes used in the site
+| loadData | Data Utilities to bulk load part and inventory data
+| labels | Label programs
+| rf | Programs that run on the handhelds
+| servers | REST servers used by the site
+

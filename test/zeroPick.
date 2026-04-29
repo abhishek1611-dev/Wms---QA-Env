@@ -1,0 +1,26 @@
+select first_name,last_name,whse_loc,p_l,part_number,qtytopick,qty_picked,
+zero_picked
+from ITEMPULL,WEB_USERS B, PARTS
+where zero_picked > 0
+and B.user_id = zpuser
+and shadow_number = shadow
+order by zpuser
+
+select
+ first_name,
+ last_name,
+ whse_loc,
+ A.p_l,
+ part_number,
+ qtytopick,
+ qty_picked,
+ zero_picked
+from ITEMPULL A,WEB_USERS B, ORDERS, ITEMS C
+where zero_picked > 0
+and B.user_id = zpuser
+and shadow_number = shadow
+and order_num = A.ord_num
+and C.ord_num = A.ord_num
+order by zpuser
+
+

@@ -1,0 +1,20 @@
+select 
+shadow_number as shadow,
+0 as upc_status,
+"" as upc_scanned,
+0 as upc_qty
+from PARTS A, WHSEQTY B 
+
+where p_l like "%"
+and B.ms_shadow = A.shadow_number
+and ms_company = 1
+ and (B.qty_avail <> 0
+   or B.qty_alloc <> 0
+   or B.qty_putaway <> 0
+   or B.qty_defect <> 0
+   or B.qty_core <> 0)
+
+ and shadow_number not in (select alt_shadow_num from  ALTERNAT
+                            where alt_shadow_num = A.shadow_number
+                            AND (alt_type_code < 1))
+;

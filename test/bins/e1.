@@ -1,0 +1,5 @@
+select whs_location,wb_zone,wb_aisle,wb_section
+from WHSELOC,WHSEBINS
+where whs_qty > 0
+and wb_location = whs_location
+;

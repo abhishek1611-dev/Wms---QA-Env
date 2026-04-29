@@ -1,0 +1,16 @@
+{
+    "name": "jd-enterprise-software/real-wms",
+    "description": "Warehouse Management System",
+    "require": {
+        "php": ">=5.4"
+    },
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Dave Erlenbach",
+            "email": "edavenbach@gmail.com",
+            "homepage": "https://www.nowherenow.com",
+            "role": "Designer and Developer"
+        }
+      ]
+}

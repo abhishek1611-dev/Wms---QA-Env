@@ -1,0 +1,91 @@
+  <div class="container" id="crudApp"> 1
+   <br />
+   <h3 class="FormHeaderFont" align="center">{title}</h3>
+    <div class="col-md-6" v-if="saveSuccess"> 2
+     <div class="messg">{{ updMessg }} </div>
+    </div> 2
+   <br />
+   <div class="panel panel-default"> 2
+    <div class="panel-heading"> 3
+     <div class="row"> 4
+      <div class="col-md-6"> 5
+       <h3 class="panel-title">{panelTitle}</h3>
+      </div> 5
+      <div class="col-md-6" align="right"> 5
+       <button class="btnlink" @click="openModel" value="Add"><img border="0" src="images/add1.png" title="Add New Record"></button>
+      </div> 5
+     </div> 4
+    </div> 3
+    <div class="panel-body"> 3
+     <div class="table-responsive"> 4
+      <table class="table table-bordered table-striped">
+       <tr>
+        <th class="FieldCaptionTD">Warehouse#</th>
+        <th class="FieldCaptionTD">Printer</th>
+        <th class="FieldCaptionTD">Description</th>
+        <th class="FieldCaptionTD">Printer Pathname</th>
+        <th class="FieldCaptionTD">Printer Type</th>
+        <th class="FieldCaptionTD">Action</th>
+       </tr>
+       <tr v-for="row in allData">
+        <td align="right">{{ row.lpt_company }}</td>
+        <td>{{ row.lpt_number }}</td>
+        <td>{{ row.lpt_description }}</td>
+        <td>{{ row.lpt_pathname }}</td>
+        <td>{{ row.lpt_type }}</td>
+        <td><button class="btnlink" name="edit" @click="fetchData(row.lpt_company,row.lpt_number)"><img src="images/edit2.png" border="0" title="Edit this Record"></button>
+        <button class="btnlink" name="delete" @click="deleteData(row.lpt_company,row.lpt_number)"><img src="images/trash2.png" border="0" title="Delete this Record"></button></td>
+       </tr>
+      </table>
+     </div> 4
+    </div> 3
+   </div> 2
+   <div v-if="ModelAU"> 2
+    <transition name="model">
+     <div class="modal-mask"> 3
+      <div class="modal-wrapper"> 4
+       <div class="modal-dialog"> 5
+        <div class="modal-content"> 6
+         <div class="modal-header"> 7
+          <button type="button" class="close" @click="ModelAU=false"><span aria-hidden="true">&times;</span></button>
+          <h4 class="modal-title FormSubHeaderFont">{{ dynamicTitle }}</h4>
+         </div> 7
+         <div class="modal-body"> 7
+<! -- Company Select -->
+           <div class="form-group"> 8
+           <input type="hidden" v-model="CompId" />
+           <label title="Company/Store/Warehouse Number">Warehouse </label><span class="required">&nbsp;*</span>
+           <select class="form-control" @change="changeSelectedComp(\$event)" :disabled="enableSelect == 0">
+            <option value="CompId">Please Select Warehouse</option>
+            <option v-for="Comp in Comps" :key="Comp.opt_val" :value="Comp.opt_val" :selected="Comp.opt_val === CompId"> {{ Comp.opt_desc }}</option>
+          </select>
+<! -- in Company Select -->
+           </div> 8 Missing div line 63
+          <div class="form-group"> 8
+           <label title="">Printer</label><span class="required">&nbsp;*</span>
+           <input type="text" title="The Printer" class="form-control" v-model="lpt_number"/>
+          </div> 8
+          <div class="form-group"> 8
+           <label title="Description of Printer">Description</label>
+           <input type="text" title="Description of Printer" class="form-control" v-model="lpt_description" />
+          <div> 8
+          <div class="form-group"> 8
+           <label title="Path of Printer">Pathname</label>
+           <input type="text" title="Path of Printer" class="form-control" v-model="lpt_pathname" />
+          <div> 8
+          <div class="form-group"> 8
+           <label title="Type of Printer">Printer Type</label>
+           <input type="text" title="Type of Printer" class="form-control" v-model="lpt_type" />
+          <div> 8
+
+          <div align="center"> 8
+           <input type="button" class="btn btn-success btn-xs" v-model="actionButton" @click="submitData" />
+          </div> 8
+         </div> 7
+        </div> 6
+       </div> 5
+      </div> 4
+     </div> 3
+    </transition>
+   </div> 2
+  </div> 1

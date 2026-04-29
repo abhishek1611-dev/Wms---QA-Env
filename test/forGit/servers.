@@ -1,0 +1,34 @@
+cd /var/www/wms
+
+#cp servers/BINTYPES_srv.php /var/www/2git/wms/
+#cp servers/COMPANY_srv.php /var/www/2git/wms/servers/
+cp servers/CONTROL_srv.php /var/www/2git/wms/servers/
+cp servers/COPTDESC_srv.php /var/www/2git/wms/servers/
+cp servers/COPTIONS_srv.php /var/www/2git/wms/servers/
+cp servers/HAZARD_CODES_srv.php /var/www/2git/wms/servers/
+cp servers/PARTS_srv.php /var/www/2git/wms/servers/
+cp servers/PICK_srv.php /var/www/2git/wms/servers/
+cp servers/PO_srv.php /var/www/2git/wms/servers/
+cp servers/PRINTERS_srv.php /var/www/2git/wms/servers/
+cp servers/RcptLine.php /var/www/2git/wms/servers/
+cp servers/SHIPVIA_srv.php /var/www/2git/wms/servers/
+cp servers/STOCKVW.php /var/www/2git/wms/servers/
+cp servers/UOMCODES_srv.php /var/www/2git/wms/servers/
+cp servers/WEB_GROUPS_srv.php /var/www/2git/wms/servers/
+cp servers/WEB_MENU_srv.php /var/www/2git/wms/servers/
+cp servers/WEB_USERS_srv.php /var/www/2git/wms/servers/
+cp servers/WHSEZONES_srv.php /var/www/2git/wms/servers/
+cp servers/WMS2ERP.php /var/www/2git/wms/servers/
+cp servers/WMS_srv.php /var/www/2git/wms/servers/
+cp servers/cl_ORDERS.php /var/www/2git/wms/servers/
+cp servers/config.php /var/www/2git/wms/servers/
+cp servers/cust_srv.php /var/www/2git/wms/servers/
+cp servers/dropdowns.php /var/www/2git/wms/servers/
+cp servers/getToteId.php /var/www/2git/wms/servers/
+cp servers/getUser.php /var/www/2git/wms/servers/
+cp servers/msrch.php /var/www/2git/wms/servers/
+cp servers/rcpt_utils.php /var/www/2git/wms/servers/
+cp servers/sVendor.php /var/www/2git/wms/servers/
+cp servers/srv_hdr.php /var/www/2git/wms/servers/
+cp servers/updORDERS.php /var/www/2git/wms/servers/
+cp servers/whse_srv.php /var/www/2git/wms/servers/

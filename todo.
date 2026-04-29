@@ -1,0 +1,30 @@
+Outgoing ----------------------------------------------------------
+* allow picking to select multiple orders
+* add zero pick button
+* add zero pick retry and verification
+* Finish packing
+* finish completion of pick to invoke wms2erp
+
+Incoming ----------------------------------------------------------
+* Show Tote/Bin in collapsable sections in recv_po.php
+* Finish management screen
+* finish completion of receipt to invoke wms2erp
+* create Receiver
+
+
+Inventory ---------------------------------------------------------
+* Adjustment
+* Move item 
+	. from bin to tote 
+	. bin to bin
+ 	. tote to bin
+* Count all (Initial inventory) add hoc with list of bins not visited
+	. Scan bin, and every thing in that bin
+		- if no UPC, allow part#/Qty entry 
+
+* Cycle count x number of parts
+	. by P/L
+  	. by zone/aisle
+ 	. by class/subline/group/...
+
+	

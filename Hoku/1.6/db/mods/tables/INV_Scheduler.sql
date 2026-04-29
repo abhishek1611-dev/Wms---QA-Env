@@ -1,0 +1,2 @@
+
+ALTER TABLE INV_Scheduler ADD COLUMN is_deleted INT DEFAULT 0;

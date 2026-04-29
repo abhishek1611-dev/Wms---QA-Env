@@ -1,0 +1,13 @@
+update WHSELOC set whs_qty = whs_qty + 2
+where whs_shadow = 521225
+and whs_location = "B 15 G 1"
+;
+delete from WHSELOC  
+where whs_shadow = 521225
+and whs_location = ""
+;
+update PARTHIST 
+set paud_tloc = "B 15 G 1"
+where paud_shadow = 521225 and paud_tloc = ""
+and paud_type = "PUT"
+;

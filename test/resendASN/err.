@@ -1,0 +1,56 @@
+     4 | 2024-05-02 13:15:01 | Receive    |          0 | {
+    "code": "500",
+    "message": "An unexpected error occurred",
+    "details": [
+        "ErrorID => WEXP_LOGIC_EXCEPTION; Details: ERROR MESSAGE => Failed loading advance ship notice. ASN not found. ErrorID => WEXP_NO_DATA_LOGIC_EXCEPTION; Details: NOTE => ASN(s) not found. LOCALHOST => pw2php73-batch1 LOCALHOST => pw2php73-batch1"
+    ]
+}                                            |
+     5 | 2024-05-02 13:15:06 | Receive    |          0 | {
+    "code": "500",
+    "message": "An unexpected error occurred",
+    "details": [
+        "ErrorID => WEXP_LOGIC_EXCEPTION; Details: ERROR MESSAGE => Failed loading advance ship notice. ASN not found. ErrorID => WEXP_NO_DATA_LOGIC_EXCEPTION; Details: NOTE => ASN(s) not found. LOCALHOST => pw2php73-batch1 LOCALHOST => pw2php73-batch1"
+    ]
+}                                            |
+     9 | 2024-05-03 17:11:05 | Receive    |          0 | {
+    "code": "500",
+    "message": "An unexpected error occurred",
+    "details": [
+        "ErrorID => WEXP_LOGIC_EXCEPTION; Details: ERROR MESSAGE => Failed loading advance ship notice. ASN not found. ErrorID => WEXP_NO_DATA_LOGIC_EXCEPTION; Details: NOTE => ASN(s) not found. LOCALHOST => pw2php73-batch1 LOCALHOST => pw2php73-batch1"
+    ]
+}                                            |
+    11 | 2024-05-06 09:52:33 | Receive    |          0 | {
+    "code": "500",
+    "message": "An unexpected error occurred",
+    "details": [
+        "ErrorID => WEXP_LOGIC_EXCEPTION; Details: ERROR MESSAGE => Failed loading advance ship notice. ASN not found. ErrorID => WEXP_NO_DATA_LOGIC_EXCEPTION; Details: NOTE => ASN(s) not found. LOCALHOST => pw2php73-batch1 LOCALHOST => pw2php73-batch1"
+    ]
+}                                            |
+    12 | 2024-05-06 09:52:37 | Receive    |          0 | {
+    "code": "500",
+    "message": "An unexpected error occurred",
+    "details": [
+        "ErrorID => WEXP_LOGIC_EXCEPTION; Details: ERROR MESSAGE => Failed loading advance ship notice. ASN not found. ErrorID => WEXP_NO_DATA_LOGIC_EXCEPTION; Details: NOTE => ASN(s) not found. LOCALHOST => pw2php73-batch1 LOCALHOST => pw2php73-batch1"
+    ]
+}                                            |
+    13 | 2024-05-06 09:52:40 | Receive    |          0 | {
+    "code": "500",
+    "message": "An unexpected error occurred",
+    "details": [
+        "ErrorID => WEXP_LOGIC_EXCEPTION; Details: ERROR MESSAGE => Failed loading advance ship notice. ASN not found. ErrorID => WEXP_NO_DATA_LOGIC_EXCEPTION; Details: NOTE => ASN(s) not found. LOCALHOST => pw2php73-batch1 LOCALHOST => pw2php73-batch1"
+    ]
+}                                            |
+    15 | 2024-05-07 12:20:11 | Receive    |          0 | {
+    "code": "500",
+    "message": "An unexpected error occurred",
+    "details": [
+        "ErrorID => WEXP_LOGIC_EXCEPTION; Details: ERROR MESSAGE => Failed loading advance ship notice. ASN not found. ErrorID => WEXP_NO_DATA_LOGIC_EXCEPTION; Details: NOTE => ASN(s) not found. LOCALHOST => pw2php73-batch1 LOCALHOST => pw2php73-batch1"
+    ]
+}                                            |
+    20 | 2024-05-08 10:03:50 | Receive    |          0 | {
+    "code": "500",
+    "message": "An unexpected error occurred",
+    "details": [
+        "ErrorID => WEXP_LOGIC_EXCEPTION; Details: ERROR MESSAGE => Failed loading advance ship notice. ASN not found. ErrorID => WEXP_NO_DATA_LOGIC_EXCEPTION; Details: NOTE => ASN(s) not found. LOCALHOST => pw2php73-batch1 LOCALHOST => pw2php73-batch1"
+    ]
+}                                            |

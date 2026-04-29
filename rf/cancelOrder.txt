@@ -1,0 +1,10 @@
+SQLs to cancel an order
+
+-- select order_num from ORDERS where host_order_num = "525827"
+
+-- update ITEMS set qty_ship = 0 where ord_num = 10163;
+
+-- delete from ITEMPULL where ord_num = 10163;
+
+-- update ORDERS set order_stat = 9 where order_num = 10163;
+

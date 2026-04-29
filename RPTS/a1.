@@ -1,0 +1,13 @@
+customer as Cust ID
+name as Name
+addr1 as Attn
+addr2 as Address
+city as City
+state as St
+zip as Zip
+ctry as Country
+contact as Contact
+phone as Phone
+email as Email
+ship_via as ShipVia
+allow_bo as B_O

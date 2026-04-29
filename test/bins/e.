@@ -1,0 +1,2 @@
+select distinct wb_aisle from WHSEBINS
+;

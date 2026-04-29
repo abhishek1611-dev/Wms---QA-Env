@@ -1,0 +1,24 @@
+select count(*) as cnt from ITEMPULL
+  where ord_num = 10057
+ and zone like "A"
+ and qty_picked < qtytopick
+;
+
+select count(*) as cnt1 from ITEMPULL
+  where ord_num = 10057
+ and zone like "A"
+ and qty_picked > qtytopick
+;
+
+select count(*) as cnt from ITEMPULL
+  where ord_num = 10057
+ and zone like "B"
+ and qty_picked < qtytopick
+;
+
+select count(*) as cnt1 from ITEMPULL
+  where ord_num = 10057
+ and zone like "B"
+ and qty_picked > qtytopick
+;
+

@@ -1,0 +1,20 @@
+select distinct order_type as Type,order_stat as Stat,
+COUNT(*) as Items,
+sum(qty_ord) as qtyOrd,
+sum(IFNULL(qtytopick,0)) as toPick,
+sum(IFNULL(qty_picked,0)) as Picked,
+sum(qty_ship) as qtyShip
+
+from ORDERS
+LEFT JOIN ITEMS A ON A.ord_num = order_num
+LEFT JOIN ITEMPULL B ON B.ord_num = order_num and B.shadow = A.shadow
+where (DATE_FORMAT(wms_date,"%m/%d/%Y") = "02/25/2025"
+or DATE_FORMAT(enter_date,"%m/%d/%Y") = "02/25/2025"
+or DATE_FORMAT(pic_done,"%m/%d/%Y") = "02/25/2025"
+or DATE_FORMAT(wms_complete,"%m/%d/%Y") = "02/25/2025"
+or wms_complete = "0000-00-00 00:00:00"
+)
+and order_stat between 0 and 6
+group by order_type,order_stat
+;
+

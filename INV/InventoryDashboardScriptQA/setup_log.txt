@@ -1,0 +1,372 @@
+[2026-04-16 05:41:50] === Migration run started ===
+[2026-04-16 05:41:50] SUCCESS (table): AssignUser_Count
+[2026-04-16 05:41:50] SUCCESS (table): CountStatus
+[2026-04-16 05:41:50] SUCCESS (table): CountTypeDescription
+[2026-04-16 05:41:50] ERROR executing SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'wms_scrip_test.INV_BATCH' doesn't exist
+SQL: ALTER TABLE `INV_BATCH`
+  ADD COLUMN `max_count` INT DEFAULT 0,
+  ADD COLUMN `by_bin_or_part` TINYINT DEFAULT 0,
+  ADD COLUMN `count_name` VARCHAR(45) DEFAULT NULL,
+  ADD COLUMN `total_remaining_count` INT DEFAULT 0,
+  ADD COLUMN `per_count` INT DEFAULT 0,
+  ADD COLUMN `recount_flag` INT DEFAULT 0,
+
+[2026-04-16 05:41:50] PARTIAL (table): INV_BATCH
+[2026-04-16 05:41:50] SUCCESS (table): INV_DISCREP
+[2026-04-16 05:41:50] ERROR executing SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'wms_scrip_test.INV_ERROR' doesn't exist
+SQL: ALTER TABLE `INV_ERROR`
+  ADD COLUMN `bin` varchar(100) DEFAULT NULL
+[2026-04-16 05:41:50] PARTIAL (table): INV_ERROR
+[2026-04-16 05:41:50] SUCCESS (table): INV_SCAD
+[2026-04-16 05:41:50] ERROR executing SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'wms_scrip_test.INV_SCAN' doesn't exist
+SQL: ALTER TABLE `INV_SCAN`
+  ADD COLUMN `actual_count` INT DEFAULT NULL,
+  ADD COLUMN `cnt_source` TINYINT DEFAULT 0,
+  ADD COLUMN `first_count` INT DEFAULT -1,
+  ADD COLUMN `inv_scad_id` INT DEFAULT NULL,
+  ADD COLUMN `old_qty` INT DEFAULT 0,
+  ADD COLUMN `host_qty` INT DEFAULT 0,
+  ADD COLUMN `recount
+[2026-04-16 05:41:50] PARTIAL (table): INV_SCAN
+[2026-04-16 05:41:50] SUCCESS (table): INV_SCAN_Recount
+[2026-04-16 05:41:50] SUCCESS (table): INV_Scheduler
+[2026-04-16 05:41:50] ERROR executing SQL: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 7
+SQL: ALTER TABLE `INV_USERS`
+  ADD COLUMN `first_access` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  ADD COLUMN `qty_count` int DEFAULT 0,
+  ADD COLUMN `user_status` tinyint DEFAULT 0,
+  ADD COLUMN `last_part` char(50) DEFAULT NULL,
+  ADD COLUMN `last_part_pl` varchar(50) DEFAULT NULL,
+  ADD COLUMN `
+[2026-04-16 05:41:50] PARTIAL (table): INV_USERS
+[2026-04-16 05:41:50] SUCCESS (table): Occurance
+[2026-04-16 05:41:50] SUCCESS (table): USER_ACTIVITY
+[2026-04-16 05:41:50] SUCCESS (table): USER_TASKS
+[2026-04-16 05:41:50] SKIPPED (table): contacts
+[2026-04-16 05:41:50] SUCCESS (table): inv_parts_scan
+[2026-04-16 05:41:50] SUCCESS (table): inv_schedule_parts
+[2026-04-16 05:41:50] ERROR executing SQL: SQLSTATE[HY000]: General error: 1293 Incorrect table definition; there can be only one TIMESTAMP column with CURRENT_TIMESTAMP in DEFAULT or ON UPDATE clause
+SQL: CREATE TABLE overall_activity (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+
+    company_id BIGINT NOT NULL,
+    user_id BIGINT NOT NULL,
+
+    activity_type VARCHAR(50) NOT NULL,
+    activity_date DATE NOT NULL,
+    activity_hour TINYINT NOT NULL,
+
+    parts_scanned INT DEFAULT 0,
+    parts_not_scanne
+[2026-04-16 05:41:51] PARTIAL (table): overall_activity
+[2026-04-16 05:41:51] SKIPPED (table): products
+[2026-04-16 05:41:51] SUCCESS index: idx_count_num on INV_SCAN_Recount
+[2026-04-16 05:41:51] SUCCESS index: idx_shadow on INV_SCAN_Recount
+[2026-04-16 05:41:51] SUCCESS index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-16 05:41:51] DEPENDENCY MISSING: table 'WHSEQTY' not found — skipping index 'idx_whseqty_primarybin'
+[2026-04-16 05:41:51] DEPENDENCY MISSING: table 'WHSEQTY' not found — skipping index 'idx_whseqty_qtyavail'
+[2026-04-16 05:41:51] SKIPPED index (already exists): idx_contacts_email on contacts
+[2026-04-16 05:41:51] SUCCESS (procedure): sp_dashboardCountsByStatus
+[2026-04-16 05:41:51] SKIPPED (procedure): GetAllContacts (file: sp_getAllContacts)
+[2026-04-16 05:41:51] SUCCESS (procedure): sp_getAllInvSchedule
+[2026-04-16 05:41:51] SUCCESS (procedure): sp_manageInvUsers
+[2026-04-16 05:41:51] SKIPPED (procedure): GetProductByName (file: sp_products)
+[2026-04-16 05:41:51] SUCCESS (procedure): sp_updateCountStatusForInvClient
+[2026-04-16 05:41:51] SUCCESS (procedure): sp_updatePartsForFinalizeApprove
+[2026-04-16 05:41:51] SUCCESS (procedure): sp_updatePartsForRecount
+[2026-04-16 05:41:51] SUCCESS (procedure): sp_updatePartsForRecountApprove
+[2026-04-16 05:41:51] SUCCESS (procedure): sp_updatePartsForRecountIgnore
+[2026-04-16 05:41:51] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecountOld)
+[2026-04-16 05:41:51] SUCCESS (procedure): sp_updateStatusAndIncCount
+[2026-04-16 05:41:51] === Migration finished — created: 24, skipped: 8, errors: 5 ===
+[2026-04-16 05:43:29] === Migration run started ===
+[2026-04-16 05:43:29] SKIPPED (table): AssignUser_Count
+[2026-04-16 05:43:29] SKIPPED (table): CountStatus
+[2026-04-16 05:43:29] SKIPPED (table): CountTypeDescription
+[2026-04-16 05:43:29] ERROR executing SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'wms_scrip_test.INV_BATCH' doesn't exist
+SQL: ALTER TABLE `INV_BATCH`
+  ADD COLUMN `max_count` INT DEFAULT 0,
+  ADD COLUMN `by_bin_or_part` TINYINT DEFAULT 0,
+  ADD COLUMN `count_name` VARCHAR(45) DEFAULT NULL,
+  ADD COLUMN `total_remaining_count` INT DEFAULT 0,
+  ADD COLUMN `per_count` INT DEFAULT 0,
+  ADD COLUMN `recount_flag` INT DEFAULT 0,
+
+[2026-04-16 05:43:29] PARTIAL (table): INV_BATCH
+[2026-04-16 05:43:29] SKIPPED (table): INV_DISCREP
+[2026-04-16 05:43:29] ERROR executing SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'wms_scrip_test.INV_ERROR' doesn't exist
+SQL: ALTER TABLE `INV_ERROR`
+  ADD COLUMN `bin` varchar(100) DEFAULT NULL
+[2026-04-16 05:43:29] PARTIAL (table): INV_ERROR
+[2026-04-16 05:43:29] SKIPPED (table): INV_SCAD
+[2026-04-16 05:43:29] ERROR executing SQL: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'wms_scrip_test.INV_SCAN' doesn't exist
+SQL: ALTER TABLE `INV_SCAN`
+  ADD COLUMN `actual_count` INT DEFAULT NULL,
+  ADD COLUMN `cnt_source` TINYINT DEFAULT 0,
+  ADD COLUMN `first_count` INT DEFAULT -1,
+  ADD COLUMN `inv_scad_id` INT DEFAULT NULL,
+  ADD COLUMN `old_qty` INT DEFAULT 0,
+  ADD COLUMN `host_qty` INT DEFAULT 0,
+  ADD COLUMN `recount
+[2026-04-16 05:43:29] PARTIAL (table): INV_SCAN
+[2026-04-16 05:43:29] SKIPPED (table): INV_SCAN_Recount
+[2026-04-16 05:43:29] SKIPPED (table): INV_Scheduler
+[2026-04-16 05:43:29] ERROR executing SQL: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 7
+SQL: ALTER TABLE `INV_USERS`
+  ADD COLUMN `first_access` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  ADD COLUMN `qty_count` int DEFAULT 0,
+  ADD COLUMN `user_status` tinyint DEFAULT 0,
+  ADD COLUMN `last_part` char(50) DEFAULT NULL,
+  ADD COLUMN `last_part_pl` varchar(50) DEFAULT NULL,
+  ADD COLUMN `
+[2026-04-16 05:43:29] PARTIAL (table): INV_USERS
+[2026-04-16 05:43:29] SKIPPED (table): Occurance
+[2026-04-16 05:43:29] SKIPPED (table): USER_ACTIVITY
+[2026-04-16 05:43:29] SKIPPED (table): USER_TASKS
+[2026-04-16 05:43:29] SKIPPED (table): contacts
+[2026-04-16 05:43:29] SKIPPED (table): inv_parts_scan
+[2026-04-16 05:43:29] SKIPPED (table): inv_schedule_parts
+[2026-04-16 05:43:29] SKIPPED (table): overall_activity
+[2026-04-16 05:43:29] SKIPPED (table): products
+[2026-04-16 05:43:29] DROPPED index: idx_count_num on INV_SCAN_Recount
+[2026-04-16 05:43:29] SUCCESS index: idx_count_num on INV_SCAN_Recount
+[2026-04-16 05:43:29] DROPPED index: idx_shadow on INV_SCAN_Recount
+[2026-04-16 05:43:29] SUCCESS index: idx_shadow on INV_SCAN_Recount
+[2026-04-16 05:43:29] DROPPED index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-16 05:43:29] SUCCESS index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-16 05:43:29] DEPENDENCY MISSING: table 'WHSEQTY' not found — skipping index 'idx_whseqty_primarybin'
+[2026-04-16 05:43:29] DEPENDENCY MISSING: table 'WHSEQTY' not found — skipping index 'idx_whseqty_qtyavail'
+[2026-04-16 05:43:29] SKIPPED index (already exists): idx_contacts_email on contacts
+[2026-04-16 05:43:29] SKIPPED (procedure): sp_dashboardCountsByStatus (file: sp_dashboardCountsByStatus)
+[2026-04-16 05:43:29] SKIPPED (procedure): GetAllContacts (file: sp_getAllContacts)
+[2026-04-16 05:43:29] SKIPPED (procedure): sp_getAllInvSchedule (file: sp_getAllInvSchedule)
+[2026-04-16 05:43:29] SKIPPED (procedure): sp_manageInvUsers (file: sp_manageInvUsers)
+[2026-04-16 05:43:29] SKIPPED (procedure): GetProductByName (file: sp_products)
+[2026-04-16 05:43:29] SKIPPED (procedure): sp_updateCountStatusForInvClient (file: sp_updateCountStatusForInvClient)
+[2026-04-16 05:43:29] SKIPPED (procedure): sp_updatePartsForFinalizeApprove (file: sp_updatePartsForFinalizeApprove)
+[2026-04-16 05:43:29] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecount)
+[2026-04-16 05:43:29] SKIPPED (procedure): sp_updatePartsForRecountApprove (file: sp_updatePartsForRecountApprove)
+[2026-04-16 05:43:29] SKIPPED (procedure): sp_updatePartsForRecountIgnore (file: sp_updatePartsForRecountIgnore)
+[2026-04-16 05:43:29] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecountOld)
+[2026-04-16 05:43:29] SKIPPED (procedure): sp_updateStatusAndIncCount (file: sp_updateStatusAndIncCount)
+[2026-04-16 05:43:29] === Migration finished — created: 3, skipped: 30, errors: 4 ===
+[2026-04-16 10:20:53] === Migration run started ===
+[2026-04-16 10:20:53] SKIPPED (table): AssignUser_Count
+[2026-04-16 10:20:53] SKIPPED (table): CountStatus
+[2026-04-16 10:20:53] SKIPPED (table): CountTypeDescription
+[2026-04-16 10:20:53] SKIPPED (table): INV_BATCH
+[2026-04-16 10:20:53] SKIPPED (table): INV_DISCREP
+[2026-04-16 10:20:53] SKIPPED (table): INV_ERROR
+[2026-04-16 10:20:53] SKIPPED (table): INV_SCAD
+[2026-04-16 10:20:53] SKIPPED (table): INV_SCAN
+[2026-04-16 10:20:53] SKIPPED (table): INV_SCAN_Recount
+[2026-04-16 10:20:53] SKIPPED (table): INV_Scheduler
+[2026-04-16 10:20:53] SKIPPED (table): INV_USERS
+[2026-04-16 10:20:53] SKIPPED (table): Occurance
+[2026-04-16 10:20:53] SKIPPED (table): USER_ACTIVITY
+[2026-04-16 10:20:53] SKIPPED (table): USER_TASKS
+[2026-04-16 10:20:53] SKIPPED (table): contacts
+[2026-04-16 10:20:53] SKIPPED (table): inv_parts_scan
+[2026-04-16 10:20:53] SKIPPED (table): inv_schedule_parts
+[2026-04-16 10:20:53] SKIPPED (table): overall_activity
+[2026-04-16 10:20:53] SKIPPED (table): products
+[2026-04-16 10:20:53] DROPPED index: idx_count_num on INV_SCAN_Recount
+[2026-04-16 10:20:53] SUCCESS index: idx_count_num on INV_SCAN_Recount
+[2026-04-16 10:20:53] DROPPED index: idx_shadow on INV_SCAN_Recount
+[2026-04-16 10:20:53] SUCCESS index: idx_shadow on INV_SCAN_Recount
+[2026-04-16 10:20:53] DROPPED index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-16 10:20:53] SUCCESS index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-16 10:20:53] DROPPED index: idx_whseqty_primarybin on WHSEQTY
+[2026-04-16 10:21:06] SUCCESS index: idx_whseqty_primarybin on WHSEQTY
+[2026-04-16 10:21:06] DROPPED index: idx_whseqty_qtyavail on WHSEQTY
+[2026-04-16 10:21:10] SUCCESS index: idx_whseqty_qtyavail on WHSEQTY
+[2026-04-16 10:21:10] SKIPPED index (already exists): idx_contacts_email on contacts
+[2026-04-16 10:21:10] SKIPPED (procedure): sp_dashboardCountsByStatus (file: sp_dashboardCountsByStatus)
+[2026-04-16 10:21:10] SKIPPED (procedure): GetAllContacts (file: sp_getAllContacts)
+[2026-04-16 10:21:10] SKIPPED (procedure): sp_getAllInvSchedule (file: sp_getAllInvSchedule)
+[2026-04-16 10:21:10] SKIPPED (procedure): sp_manageInvUsers (file: sp_manageInvUsers)
+[2026-04-16 10:21:10] SKIPPED (procedure): GetProductByName (file: sp_products)
+[2026-04-16 10:21:10] SKIPPED (procedure): sp_updateCountStatusForInvClient (file: sp_updateCountStatusForInvClient)
+[2026-04-16 10:21:10] SKIPPED (procedure): sp_updatePartsForFinalizeApprove (file: sp_updatePartsForFinalizeApprove)
+[2026-04-16 10:21:10] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecount)
+[2026-04-16 10:21:10] SKIPPED (procedure): sp_updatePartsForRecountApprove (file: sp_updatePartsForRecountApprove)
+[2026-04-16 10:21:10] SKIPPED (procedure): sp_updatePartsForRecountIgnore (file: sp_updatePartsForRecountIgnore)
+[2026-04-16 10:21:10] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecountOld)
+[2026-04-16 10:21:10] SKIPPED (procedure): sp_updateStatusAndIncCount (file: sp_updateStatusAndIncCount)
+[2026-04-16 10:21:10] === Migration finished — created: 5, skipped: 32, errors: 0 ===
+[2026-04-16 10:27:44] === Migration run started ===
+[2026-04-16 10:27:44] SKIPPED (table): AssignUser_Count
+[2026-04-16 10:27:44] SKIPPED (table): CountStatus
+[2026-04-16 10:27:44] SKIPPED (table): CountTypeDescription
+[2026-04-16 10:27:44] SKIPPED (table): INV_BATCH
+[2026-04-16 10:27:44] SKIPPED (table): INV_DISCREP
+[2026-04-16 10:27:44] SKIPPED (table): INV_ERROR
+[2026-04-16 10:27:44] SKIPPED (table): INV_SCAD
+[2026-04-16 10:27:44] SKIPPED (table): INV_SCAN
+[2026-04-16 10:27:44] SKIPPED (table): INV_SCAN_Recount
+[2026-04-16 10:27:44] SKIPPED (table): INV_Scheduler
+[2026-04-16 10:27:44] SKIPPED (table): INV_USERS
+[2026-04-16 10:27:44] SKIPPED (table): Occurance
+[2026-04-16 10:27:44] SKIPPED (table): USER_ACTIVITY
+[2026-04-16 10:27:44] SKIPPED (table): USER_TASKS
+[2026-04-16 10:27:44] SKIPPED (table): contacts
+[2026-04-16 10:27:44] SKIPPED (table): inv_parts_scan
+[2026-04-16 10:27:44] SKIPPED (table): inv_schedule_parts
+[2026-04-16 10:27:44] SKIPPED (table): overall_activity
+[2026-04-16 10:27:44] SKIPPED (table): products
+[2026-04-16 10:27:44] DROPPED index: idx_count_num on INV_SCAN_Recount
+[2026-04-16 10:27:44] SUCCESS index: idx_count_num on INV_SCAN_Recount
+[2026-04-16 10:27:44] DROPPED index: idx_shadow on INV_SCAN_Recount
+[2026-04-16 10:27:44] SUCCESS index: idx_shadow on INV_SCAN_Recount
+[2026-04-16 10:27:44] DROPPED index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-16 10:27:44] SUCCESS index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-16 10:27:44] DROPPED index: idx_whseqty_primarybin on WHSEQTY
+[2026-04-16 10:27:54] SUCCESS index: idx_whseqty_primarybin on WHSEQTY
+[2026-04-16 10:27:54] DROPPED index: idx_whseqty_qtyavail on WHSEQTY
+[2026-04-16 10:27:59] SUCCESS index: idx_whseqty_qtyavail on WHSEQTY
+[2026-04-16 10:27:59] SKIPPED index (already exists): idx_contacts_email on contacts
+[2026-04-16 10:27:59] SKIPPED (procedure): sp_dashboardCountsByStatus (file: sp_dashboardCountsByStatus)
+[2026-04-16 10:27:59] SKIPPED (procedure): GetAllContacts (file: sp_getAllContacts)
+[2026-04-16 10:27:59] SKIPPED (procedure): sp_getAllInvSchedule (file: sp_getAllInvSchedule)
+[2026-04-16 10:27:59] SKIPPED (procedure): sp_manageInvUsers (file: sp_manageInvUsers)
+[2026-04-16 10:27:59] SKIPPED (procedure): GetProductByName (file: sp_products)
+[2026-04-16 10:27:59] SKIPPED (procedure): sp_updateCountStatusForInvClient (file: sp_updateCountStatusForInvClient)
+[2026-04-16 10:27:59] SKIPPED (procedure): sp_updatePartsForFinalizeApprove (file: sp_updatePartsForFinalizeApprove)
+[2026-04-16 10:27:59] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecount)
+[2026-04-16 10:27:59] SKIPPED (procedure): sp_updatePartsForRecountApprove (file: sp_updatePartsForRecountApprove)
+[2026-04-16 10:27:59] SKIPPED (procedure): sp_updatePartsForRecountIgnore (file: sp_updatePartsForRecountIgnore)
+[2026-04-16 10:27:59] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecountOld)
+[2026-04-16 10:27:59] SKIPPED (procedure): sp_updateStatusAndIncCount (file: sp_updateStatusAndIncCount)
+[2026-04-16 10:27:59] === Migration finished — created: 5, skipped: 32, errors: 0 ===
+[2026-04-16 10:29:57] === Migration run started ===
+[2026-04-16 10:29:57] SKIPPED (table): AssignUser_Count
+[2026-04-16 10:29:57] SKIPPED (table): CountStatus
+[2026-04-16 10:29:57] SKIPPED (table): CountTypeDescription
+[2026-04-16 10:29:57] SKIPPED (table): INV_BATCH
+[2026-04-16 10:29:57] SKIPPED (table): INV_DISCREP
+[2026-04-16 10:29:57] SKIPPED (table): INV_ERROR
+[2026-04-16 10:29:57] SKIPPED (table): INV_SCAD
+[2026-04-16 10:29:57] SKIPPED (table): INV_SCAN
+[2026-04-16 10:29:57] SKIPPED (table): INV_SCAN_Recount
+[2026-04-16 10:29:57] SKIPPED (table): INV_Scheduler
+[2026-04-16 10:29:57] SKIPPED (table): INV_USERS
+[2026-04-16 10:29:57] SKIPPED (table): Occurance
+[2026-04-16 10:29:57] SKIPPED (table): USER_ACTIVITY
+[2026-04-16 10:29:57] SKIPPED (table): USER_TASKS
+[2026-04-16 10:29:57] SKIPPED (table): contacts
+[2026-04-16 10:29:57] SKIPPED (table): inv_parts_scan
+[2026-04-16 10:29:57] SKIPPED (table): inv_schedule_parts
+[2026-04-16 10:29:57] SKIPPED (table): overall_activity
+[2026-04-16 10:29:57] SKIPPED (table): products
+[2026-04-16 10:29:57] DROPPED index: idx_count_num on INV_SCAN_Recount
+[2026-04-16 10:29:57] SUCCESS index: idx_count_num on INV_SCAN_Recount
+[2026-04-16 10:29:57] DROPPED index: idx_shadow on INV_SCAN_Recount
+[2026-04-16 10:29:57] SUCCESS index: idx_shadow on INV_SCAN_Recount
+[2026-04-16 10:29:57] DROPPED index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-16 10:29:57] SUCCESS index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-16 10:29:57] DROPPED index: idx_whseqty_primarybin on WHSEQTY
+[2026-04-16 10:30:07] SUCCESS index: idx_whseqty_primarybin on WHSEQTY
+[2026-04-16 10:30:07] DROPPED index: idx_whseqty_qtyavail on WHSEQTY
+[2026-04-16 10:30:11] SUCCESS index: idx_whseqty_qtyavail on WHSEQTY
+[2026-04-16 10:30:11] SKIPPED index (already exists): idx_contacts_email on contacts
+[2026-04-16 10:30:11] SKIPPED (procedure): sp_dashboardCountsByStatus (file: sp_dashboardCountsByStatus)
+[2026-04-16 10:30:11] SKIPPED (procedure): GetAllContacts (file: sp_getAllContacts)
+[2026-04-16 10:30:11] SKIPPED (procedure): sp_getAllInvSchedule (file: sp_getAllInvSchedule)
+[2026-04-16 10:30:11] SKIPPED (procedure): sp_manageInvUsers (file: sp_manageInvUsers)
+[2026-04-16 10:30:11] SKIPPED (procedure): GetProductByName (file: sp_products)
+[2026-04-16 10:30:11] SKIPPED (procedure): sp_updateCountStatusForInvClient (file: sp_updateCountStatusForInvClient)
+[2026-04-16 10:30:11] SKIPPED (procedure): sp_updatePartsForFinalizeApprove (file: sp_updatePartsForFinalizeApprove)
+[2026-04-16 10:30:11] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecount)
+[2026-04-16 10:30:11] SKIPPED (procedure): sp_updatePartsForRecountApprove (file: sp_updatePartsForRecountApprove)
+[2026-04-16 10:30:11] SKIPPED (procedure): sp_updatePartsForRecountIgnore (file: sp_updatePartsForRecountIgnore)
+[2026-04-16 10:30:11] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecountOld)
+[2026-04-16 10:30:11] SKIPPED (procedure): sp_updateStatusAndIncCount (file: sp_updateStatusAndIncCount)
+[2026-04-16 10:30:11] === Migration finished — created: 5, skipped: 32, errors: 0 ===
+[2026-04-16 11:47:05] === Migration run started ===
+[2026-04-16 11:47:05] SKIPPED (table): AssignUser_Count
+[2026-04-16 11:47:05] SKIPPED (table): CountStatus
+[2026-04-16 11:47:05] SKIPPED (table): CountTypeDescription
+[2026-04-16 11:47:05] SKIPPED (table): INV_BATCH
+[2026-04-16 11:47:05] SKIPPED (table): INV_DISCREP
+[2026-04-16 11:47:05] SKIPPED (table): INV_ERROR
+[2026-04-16 11:47:05] SKIPPED (table): INV_SCAD
+[2026-04-16 11:47:05] SKIPPED (table): INV_SCAN
+[2026-04-16 11:47:05] SKIPPED (table): INV_SCAN_Recount
+[2026-04-16 11:47:05] SKIPPED (table): INV_Scheduler
+[2026-04-16 11:47:05] SKIPPED (table): INV_USERS
+[2026-04-16 11:47:05] SKIPPED (table): Occurance
+[2026-04-16 11:47:05] SKIPPED (table): USER_ACTIVITY
+[2026-04-16 11:47:05] SKIPPED (table): USER_TASKS
+[2026-04-16 11:47:05] SKIPPED (table): contacts
+[2026-04-16 11:47:05] SKIPPED (table): inv_parts_scan
+[2026-04-16 11:47:05] SKIPPED (table): inv_schedule_parts
+[2026-04-16 11:47:05] SKIPPED (table): overall_activity
+[2026-04-16 11:47:05] SKIPPED (table): products
+[2026-04-16 11:47:05] DROPPED index: idx_count_num on INV_SCAN_Recount
+[2026-04-16 11:47:05] SUCCESS index: idx_count_num on INV_SCAN_Recount
+[2026-04-16 11:47:05] DROPPED index: idx_shadow on INV_SCAN_Recount
+[2026-04-16 11:47:05] SUCCESS index: idx_shadow on INV_SCAN_Recount
+[2026-04-16 11:47:05] DROPPED index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-16 11:47:05] SUCCESS index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-16 11:47:05] DROPPED index: idx_whseqty_primarybin on WHSEQTY
+[2026-04-16 11:47:15] SUCCESS index: idx_whseqty_primarybin on WHSEQTY
+[2026-04-16 11:47:15] DROPPED index: idx_whseqty_qtyavail on WHSEQTY
+[2026-04-16 11:47:19] SUCCESS index: idx_whseqty_qtyavail on WHSEQTY
+[2026-04-16 11:47:19] SKIPPED index (already exists): idx_contacts_email on contacts
+[2026-04-16 11:47:19] SKIPPED (procedure): sp_dashboardCountsByStatus (file: sp_dashboardCountsByStatus)
+[2026-04-16 11:47:19] SKIPPED (procedure): GetAllContacts (file: sp_getAllContacts)
+[2026-04-16 11:47:19] SKIPPED (procedure): sp_getAllInvSchedule (file: sp_getAllInvSchedule)
+[2026-04-16 11:47:19] SKIPPED (procedure): sp_manageInvUsers (file: sp_manageInvUsers)
+[2026-04-16 11:47:19] SKIPPED (procedure): GetProductByName (file: sp_products)
+[2026-04-16 11:47:19] SKIPPED (procedure): sp_updateCountStatusForInvClient (file: sp_updateCountStatusForInvClient)
+[2026-04-16 11:47:19] SKIPPED (procedure): sp_updatePartsForFinalizeApprove (file: sp_updatePartsForFinalizeApprove)
+[2026-04-16 11:47:19] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecount)
+[2026-04-16 11:47:19] SKIPPED (procedure): sp_updatePartsForRecountApprove (file: sp_updatePartsForRecountApprove)
+[2026-04-16 11:47:19] SKIPPED (procedure): sp_updatePartsForRecountIgnore (file: sp_updatePartsForRecountIgnore)
+[2026-04-16 11:47:19] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecountOld)
+[2026-04-16 11:47:19] SKIPPED (procedure): sp_updateStatusAndIncCount (file: sp_updateStatusAndIncCount)
+[2026-04-16 11:47:19] === Migration finished — created: 5, skipped: 32, errors: 0 ===
+[2026-04-28 06:38:34] === Migration run started ===
+[2026-04-28 06:38:34] SKIPPED (table): AssignUser_Count
+[2026-04-28 06:38:34] SKIPPED (table): CountStatus
+[2026-04-28 06:38:34] SKIPPED (table): CountTypeDescription
+[2026-04-28 06:38:34] SKIPPED (table): INV_BATCH
+[2026-04-28 06:38:34] SKIPPED (table): INV_DISCREP
+[2026-04-28 06:38:34] SKIPPED (table): INV_ERROR
+[2026-04-28 06:38:34] SKIPPED (table): INV_SCAD
+[2026-04-28 06:38:34] SKIPPED (table): INV_SCAN
+[2026-04-28 06:38:34] SKIPPED (table): INV_SCAN_Recount
+[2026-04-28 06:38:34] SKIPPED (table): INV_Scheduler
+[2026-04-28 06:38:34] SKIPPED (table): INV_USERS
+[2026-04-28 06:38:34] SKIPPED (table): Occurance
+[2026-04-28 06:38:34] SKIPPED (table): USER_ACTIVITY
+[2026-04-28 06:38:34] SKIPPED (table): USER_TASKS
+[2026-04-28 06:38:34] SKIPPED (table): contacts
+[2026-04-28 06:38:34] SKIPPED (table): inv_parts_scan
+[2026-04-28 06:38:34] SKIPPED (table): inv_schedule_parts
+[2026-04-28 06:38:34] SKIPPED (table): overall_activity
+[2026-04-28 06:38:34] SKIPPED (table): products
+[2026-04-28 06:38:34] DROPPED index: idx_count_num on INV_SCAN_Recount
+[2026-04-28 06:38:34] SUCCESS index: idx_count_num on INV_SCAN_Recount
+[2026-04-28 06:38:34] DROPPED index: idx_shadow on INV_SCAN_Recount
+[2026-04-28 06:38:34] SUCCESS index: idx_shadow on INV_SCAN_Recount
+[2026-04-28 06:38:34] DROPPED index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-28 06:38:34] SUCCESS index: idx_whse_loc on INV_SCAN_Recount
+[2026-04-28 06:38:35] DROPPED index: idx_whseqty_primarybin on WHSEQTY
+[2026-04-28 06:38:47] SUCCESS index: idx_whseqty_primarybin on WHSEQTY
+[2026-04-28 06:38:47] DROPPED index: idx_whseqty_qtyavail on WHSEQTY
+[2026-04-28 06:38:52] SUCCESS index: idx_whseqty_qtyavail on WHSEQTY
+[2026-04-28 06:38:52] SKIPPED index (already exists): idx_contacts_email on contacts
+[2026-04-28 06:38:52] SKIPPED (procedure): sp_dashboardCountsByStatus (file: sp_dashboardCountsByStatus)
+[2026-04-28 06:38:52] SKIPPED (procedure): GetAllContacts (file: sp_getAllContacts)
+[2026-04-28 06:38:52] SKIPPED (procedure): sp_getAllInvSchedule (file: sp_getAllInvSchedule)
+[2026-04-28 06:38:52] SKIPPED (procedure): sp_manageInvUsers (file: sp_manageInvUsers)
+[2026-04-28 06:38:52] SKIPPED (procedure): GetProductByName (file: sp_products)
+[2026-04-28 06:38:52] SKIPPED (procedure): sp_updateCountStatusForInvClient (file: sp_updateCountStatusForInvClient)
+[2026-04-28 06:38:52] SKIPPED (procedure): sp_updatePartsForFinalizeApprove (file: sp_updatePartsForFinalizeApprove)
+[2026-04-28 06:38:52] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecount)
+[2026-04-28 06:38:52] SKIPPED (procedure): sp_updatePartsForRecountApprove (file: sp_updatePartsForRecountApprove)
+[2026-04-28 06:38:52] SKIPPED (procedure): sp_updatePartsForRecountIgnore (file: sp_updatePartsForRecountIgnore)
+[2026-04-28 06:38:52] SKIPPED (procedure): sp_updatePartsForRecount (file: sp_updatePartsForRecountOld)
+[2026-04-28 06:38:52] SKIPPED (procedure): sp_updateStatusAndIncCount (file: sp_updateStatusAndIncCount)
+[2026-04-28 06:38:52] === Migration finished — created: 5, skipped: 32, errors: 0 ===

@@ -1,0 +1,27 @@
+select 
+distinct
+p_l as PL,
+pl_desc,
+IFNULL(count(*),0)
+from PARTS A, WHSEQTY B , PRODLINE C
+
+where p_l like "%"
+and B.ms_shadow = A.shadow_number
+and ms_company = 1
+ and (B.qty_avail <> 0
+   or B.qty_alloc <> 0
+   or B.qty_putaway <> 0
+   or B.qty_defect <> 0
+   or B.qty_core <> 0)
+
+ and shadow_number not in (select alt_shadow_num from  ALTERNAT
+                            where alt_shadow_num = A.shadow_number
+                            AND (alt_type_code < 1))
+and pl_company = 1
+and pl_code = p_l
+
+group by p_l
+having count(*) > 0
+order by p_l
+
+;

@@ -1,0 +1,34 @@
+recving
+Move update Inv to RcptLine server
+Update recv_po with the ud inv changes
+	When a po is entered and a RECP# is not set, ask of they want to join in receiving the current open batch (or start a new batches)
+--------------SQL----------------
+select
+distinct A.batch_num,wms_po_num,packing_slip
+from RCPT_INWORK A, RCPT_BATCH B
+where A.wms_po_num  = 1013
+and B.batch_num = A.batch_num
+and batch_status < 1
+group by A.batch_num
+
+---------------------------------
+Test trigger on RCPT_SCAN to make sure user is added
+When user says complete, update RCPT_USER with laction of "CPL" (complete)
+check if received 100% and all is putaway, if so, initiate xfer to host
+
+
+Putaway
+validate pallet with RCPT_TOTE to make sure it is a receiving tote
+grab all PO's for that tote.
+Update the inventory with new server version
+remove item from tote when it is putaway, if no more items in tote, flag as unused
+check if received 100% and all is received and putaway, if so, initiate xfer to host
+
+Dashboard
+Create new screen of in process, of current receipts, expand to detail screen
+showing
+	line items (received, all, open)
+	Current users
+	Current totes
+
+

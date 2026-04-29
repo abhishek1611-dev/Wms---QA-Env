@@ -1,0 +1,83 @@
+Howdy Dave,
+
+                The following are some initial questions concerning the integration of WMS with PartsWatch:
+
+Host to WMS pdf:
+
+Vendors (page 11):
+
+1.       Are we required to send Allow Back Order? (PW note: this is Fill Policy in PW?)
+--------------------------------------------------------------------------
+Since there are no column headings in the data sent, all fields need to be present. This field is to inform the WMS if this vendors fill policy is Cancel non-received items or keep the PO to allow for subsequent receivings. 
+At this point, you should just set it to a "Y".
+--------------------------------------------------------------------------
+
+Customers (page 12):
+
+1.       What is the purpose of sending newly created or updated Customer (Account) information beyond what is on the sales order? (i.e. How is the Customer table used in the WMS?)
+
+2.       Confirm that Name, Address 1 and Address 2 refer to Bill To  - not Ship To.
+--------------------------------------------------------------------------
+ Customer names and addresses are Ship To information, not bill to.
+
+ Customer Table is used for;
+* Ability to search for Orders and their status by customer number or name, address or city
+* Shipping Labels
+* Save space in every order transaction so redundant names and addresses do not have to be sent. Address info is only sent in the Sales Order if it is a drop shipment to an address other than the customers address.
+* In the future, the table will also be used to stage shipments for what order trucks should be loaded
+
+--------------------------------------------------------------------------
+
+Outbound Documents / Sales Orders (Pick tickets) (pages 23 & 24):
+
+1.                       Confirm we will allow line item additions or deletions from a pick ticket sent to WMS?
+
+ú         Under what conditions will this be allowed?
+
+ú         Under what conditions will this not be allowed?
+
+2.       If item additions or deletions from a pick ticket sent to WMS are NOT allowed, do we lock the ticket to prevent changes?
+
+3.       If the picker has not yet begun to pick the sales order, confirm we can delete the Sales Order.
+
+4.       If a picker has begun to pick the sales order, will we allow the sales order to be deleted. Confirm we will allow a pick ticket sent to WMS be deleted?
+
+5.       For a sales order deletion, must we provide all the Sales Order Item Details? What are the required fields for the header and details?
+
+6.       Statement: The Host will send the sales order to WMS when the Pick button is clicked, putting the part(s) on Reserve.
+
+7.       Will WMS or PartsWatch print the pick ticket?
+
+8.       Will WMS be using a Scan Gun/Android device or paper pick tickets to pull product?
+
+9.       Confirm ONLY parts on a sales order are sent to WMS . not Labor, nor Freight? 
+
+10.   Will PartsWatch send parts that will not be picked in the warehouse, but that are sourced by PartsWatch on the sales order to WMS?
+
+Note: this refers to parts that will be acquired from an outside source by PartsWatch . not from the warehouse.
+
+11.   What does the Special Order Number field refer to on the Sales Order Item Details record type?
+
+12.   Will we allow Sell items and resellable Return items to be on the same sales order sent to WMS?
+
+13.   How is the Merchandise Type field (MDSE) used on the Sales Order Header?
+
+ú         Are we selling Defects or Cores?
+
+ú         Should we always set this field to zero?
+
+14.   Will we allow Sell items, Defective Returns, and Core returns to be on the same sales order sent to WMS?
+
+WMS to Host:
+
+                Shipments (page 4):
+
+1.       How will we handle multiple Ship To addresses?
+
+2.       How will we handle a Shipments file from WMS for a sales order when the sales order is completely picked/shipped? Will we finalize the invoice at that point?
+
+3.       How will we handle a Shipments file from WMS for a sales order when the sales order is partially picked/shipped (e.g. units short, units over, or the incorrect part was picked)?
+
+ 
+
+Request: it would be helpful if you could go through your Host to WMS and WMS to Host pdf docs and add a .Yes. (or .Y.), .No. or (.N.), or .?. (where you are not certain) to the .Req. column at least in the tables of the docs that will be used in this initial phase of the project. 

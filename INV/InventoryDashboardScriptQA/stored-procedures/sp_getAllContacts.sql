@@ -1,0 +1,8 @@
+DELIMITER $$
+
+CREATE PROCEDURE GetAllContacts()
+BEGIN
+    SELECT * FROM contacts;
+END $$
+
+DELIMITER ;

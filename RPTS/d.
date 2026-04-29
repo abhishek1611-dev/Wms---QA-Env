@@ -1,0 +1,14 @@
+select p_l,part_number,part_desc,(qty_avail + qty_alloc) as QOH,IFNULL(alt_part_number," "),IFNULL(ABS(alt_type_code),"")
+from PARTS A
+LEFT JOIN ALTERNAT C
+ON C.alt_shadow_num = A.shadow_number
+AND C.alt_type_code < 1
+JOIN WHSEQTY B ON B.ms_shadow = A.shadow_number
+and (B.qty_avail <> 0
+or B.qty_alloc <> 0)
+
+where A.p_l like "%"
+
+order by p_l,part_number,alt_part_number
+
+;
